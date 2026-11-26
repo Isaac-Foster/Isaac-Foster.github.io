@@ -4,7 +4,7 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Isack Vitor | Engenheiro Backend · Python, IA Local, Finanças &amp; DevOps</title>
-    <meta name="description" content="Portfólio de Isack Vitor — Engenheiro Backend Full Cycle especializado em Python, FastAPI, Arquitetura Hexagonal, Multi-Tenancy, IA Vetorial/OCR Local, Robôs de Alta Performance e DevOps.">
+    <meta name="description" content="Portfólio de Isack Vitor, engenheiro backend especializado em Python e FastAPI. Conheça projetos de contabilidade multi-tenant, OCR local e automação de processos.">
     <link rel="shortcut icon" href="image.ico" type="image/x-icon">
     
     <!-- Tailwind CSS CDN -->
@@ -59,6 +59,15 @@
             --bg-base: #090807;
             --accent: #ea580c;
             --accent-glow: rgba(234, 88, 12, 0.25);
+        }
+
+        main section[id] {
+            scroll-margin-top: 6rem;
+        }
+
+        :where(a, button):focus-visible {
+            outline: 2px solid #fb923c;
+            outline-offset: 4px;
         }
 
         /* Subtle Noise Overlay */
@@ -150,7 +159,7 @@
             </a>
 
             <!-- Nav Links -->
-            <nav class="hidden md:flex items-center gap-7 text-sm font-medium text-[#b0a79a]">
+            <nav aria-label="Navegação principal" class="hidden lg:flex items-center gap-5 text-sm font-medium text-[#b0a79a]">
                 <a href="#projetos" class="hover:text-brand-400 transition-colors">Projetos &amp; Cases</a>
                 <a href="#skills" class="hover:text-brand-400 transition-colors">Skills &amp; Arquitetura</a>
                 <a href="#experiencia" class="hover:text-brand-400 transition-colors">Experiência</a>
@@ -160,13 +169,13 @@
 
             <!-- Status Badge & CTA -->
             <div class="flex items-center gap-3">
-                <div class="hidden lg:inline-flex items-center gap-2 rounded-full border border-emerald-500/25 bg-emerald-500/10 px-3 py-1 text-xs font-medium text-emerald-400">
+                <div class="hidden xl:inline-flex items-center gap-2 rounded-full border border-emerald-500/25 bg-emerald-500/10 px-3 py-1 text-xs font-medium text-emerald-400">
                     <span class="w-2 h-2 rounded-full bg-emerald-400 animate-pulse-dot"></span>
                     Disponível para novos projetos
                 </div>
                 <a href="https://wa.me/5527988090038" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-2 rounded-lg bg-brand-600 hover:bg-brand-500 px-4 py-2 text-sm font-semibold text-white shadow-lg shadow-brand-900/30 transition-all hover:shadow-brand-600/30 hover:-translate-y-0.5" aria-label="Contato via WhatsApp">
                     <i class="fa-brands fa-whatsapp text-base" aria-hidden="true"></i>
-                    <span class="hidden sm:inline">WhatsApp</span>
+                    <span>WhatsApp</span>
                 </a>
             </div>
         </div>
@@ -188,17 +197,20 @@
                         </div>
 
                         <h1 class="font-display font-bold text-3xl sm:text-4xl md:text-5xl text-white tracking-tight leading-[1.18] mb-5">
-                            Sistemas corporativos de alta escala, <span class="text-brand-400">APIs multi-tenant</span> e automações com IA.
+                            Engenharia backend com <span class="text-brand-400">Python e FastAPI</span>
                         </h1>
 
                         <p class="text-[#c7beb3] text-base sm:text-lg font-normal leading-relaxed mb-8 max-w-2xl">
-                            CEO da <strong>FixTeam</strong> e Engenheiro de Software sênior. Construção de plataformas corporativas resilientes em Python/FastAPI, arquiteturas orientadas a eventos, autenticação <strong>AWS Cognito com RBAC granular</strong> e automações com IA aplicada em produção.
+                            Sou engenheiro de software sênior e CEO da <strong>FixTeam</strong>. Desenvolvo plataformas financeiras multi-tenant, APIs orientadas a eventos e automações com OCR e IA local.
                         </p>
 
                         <!-- Action Buttons -->
                         <div class="flex flex-wrap gap-4 items-center">
                             <a href="#projetos" class="inline-flex items-center gap-2 rounded-lg bg-brand-600 hover:bg-brand-500 px-5 py-3 text-sm font-semibold text-white shadow-xl shadow-brand-900/40 transition-all hover:shadow-brand-600/30 hover:-translate-y-0.5">
-                                <i class="fa-solid fa-layer-group" aria-hidden="true"></i> Explorar Cases &amp; Projetos
+                                <i class="fa-solid fa-layer-group" aria-hidden="true"></i> Ver projetos
+                            </a>
+                            <a href="#experiencia" class="inline-flex items-center gap-2 rounded-lg border border-white/15 bg-white/[0.04] hover:bg-white/[0.09] hover:border-white/25 px-5 py-3 text-sm font-medium text-white transition-all">
+                                Ver experiência
                             </a>
                             <a href="https://github.com/Isaac-Foster" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-2 rounded-lg border border-white/15 bg-white/[0.04] hover:bg-white/[0.09] hover:border-white/25 px-5 py-3 text-sm font-medium text-white transition-all hover:-translate-y-0.5">
                                 <i class="fa-brands fa-github text-lg" aria-hidden="true"></i> GitHub (@Isaac-Foster)
@@ -946,7 +958,7 @@
                         <div class="glass-card rounded-2xl p-6 sm:p-7 border border-white/10">
                             <div class="flex flex-wrap items-center justify-between gap-2 mb-2">
                                 <h3 class="font-display font-bold text-xl text-white">Rime Tecnologia <span class="text-sm font-normal text-[#a89e90]">(Software House)</span></h3>
-                                <span class="font-mono text-xs text-[#9e9486]">Out 2024 – Jul 2025 · Remoto</span>
+                                <span class="font-mono text-xs text-[#9e9486]"><time datetime="2021-03">Março de 2021</time> a <time datetime="2025-05">maio de 2025</time> · Remoto</span>
                             </div>
                             <p class="font-semibold text-brand-400 text-sm mb-3">Desenvolvedor Python / Full Cycle</p>
                             <p class="text-[#c4bbb0] text-sm leading-relaxed mb-4">
