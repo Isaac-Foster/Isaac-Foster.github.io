@@ -62,7 +62,7 @@
         }
 
         main section[id] {
-            scroll-margin-top: 6rem;
+            scroll-margin-top: 9rem;
         }
 
         :where(a, button):focus-visible {
@@ -152,23 +152,14 @@
 
     <!-- Navigation Header -->
     <header class="sticky top-0 z-50 border-b border-white/[0.07] bg-[#090807]/85 backdrop-blur-xl transition-all duration-200">
-        <div class="max-w-6xl mx-auto px-4 sm:px-6 h-16 md:h-20 flex items-center justify-between">
+        <div class="max-w-6xl mx-auto px-4 sm:px-6 grid grid-cols-[1fr_auto] lg:grid-cols-[auto_1fr_auto] items-center gap-x-6">
             <!-- Brand Logo -->
-            <a href="#top" class="group flex items-center gap-3 font-display font-bold text-lg md:text-xl tracking-tight text-white transition-transform hover:scale-[1.02]">
+            <a href="#top" class="group flex items-center min-h-16 md:min-h-20 gap-3 font-display font-bold text-lg md:text-xl tracking-tight text-white transition-transform hover:scale-[1.02]">
                 <span>Isack Vitor<span class="text-brand-500">.</span></span>
             </a>
 
-            <!-- Nav Links -->
-            <nav aria-label="Navegação principal" class="hidden lg:flex items-center gap-5 text-sm font-medium text-[#b0a79a]">
-                <a href="#projetos" class="hover:text-brand-400 transition-colors">Projetos &amp; Cases</a>
-                <a href="#skills" class="hover:text-brand-400 transition-colors">Skills &amp; Arquitetura</a>
-                <a href="#experiencia" class="hover:text-brand-400 transition-colors">Experiência</a>
-                <a href="#sobre" class="hover:text-brand-400 transition-colors">Sobre</a>
-                <a href="#contato" class="hover:text-brand-400 transition-colors">Contato</a>
-            </nav>
-
             <!-- Status Badge & CTA -->
-            <div class="flex items-center gap-3">
+            <div class="flex items-center gap-3 justify-self-end lg:col-start-3 lg:row-start-1">
                 <div class="hidden xl:inline-flex items-center gap-2 rounded-full border border-emerald-500/25 bg-emerald-500/10 px-3 py-1 text-xs font-medium text-emerald-400">
                     <span class="w-2 h-2 rounded-full bg-emerald-400 animate-pulse-dot"></span>
                     Disponível para novos projetos
@@ -178,25 +169,34 @@
                     <span>WhatsApp</span>
                 </a>
             </div>
+
+            <!-- Nav Links -->
+            <nav aria-label="Navegação principal" class="col-span-2 lg:col-span-1 lg:col-start-2 lg:row-start-1 flex items-center gap-x-4 gap-y-1 lg:justify-center lg:gap-6 flex-wrap border-t border-white/10 lg:border-0 pb-2 lg:pb-0 pt-1 lg:pt-0 text-xs sm:text-sm font-medium text-[#c7beb3]">
+                <a href="#projetos" class="py-1 hover:text-brand-400 transition-colors">Projetos</a>
+                <a href="#skills" class="py-1 hover:text-brand-400 transition-colors">Competências</a>
+                <a href="#experiencia" class="py-1 hover:text-brand-400 transition-colors">Experiência</a>
+                <a href="#sobre" class="py-1 hover:text-brand-400 transition-colors">Sobre</a>
+                <a href="#contato" class="py-1 hover:text-brand-400 transition-colors">Contato</a>
+            </nav>
         </div>
     </header>
 
     <main class="relative z-10">
         <!-- Hero Section -->
-        <section id="top" class="relative pt-12 pb-20 md:pt-20 md:pb-28 overflow-hidden border-b border-white/[0.06]">
+        <section id="top" class="relative pt-12 pb-14 sm:pt-16 sm:pb-20 lg:py-24 overflow-hidden border-b border-white/[0.06]">
             <div class="absolute inset-0 grid-pattern opacity-30 pointer-events-none" aria-hidden="true"></div>
             
             <div class="max-w-6xl mx-auto px-4 sm:px-6 relative">
-                <div class="flex flex-col lg:flex-row items-start lg:items-center justify-between gap-12">
+                <div class="grid gap-10 lg:grid-cols-[1.1fr_1fr] lg:items-center lg:gap-12">
                     
                     <!-- Text Content -->
-                    <div class="flex-1 max-w-3xl">
-                        <div class="inline-flex items-center gap-2 rounded-md border border-brand-500/30 bg-brand-950/40 px-3 py-1 font-mono text-xs font-medium text-brand-300 mb-5">
+                    <div class="min-w-0 max-w-2xl">
+                        <div class="flex items-center gap-2 font-mono text-xs font-medium uppercase tracking-wider text-brand-300 mb-4">
                             <span class="w-1.5 h-1.5 rounded-full bg-brand-400"></span>
-                            CEO FixTeam · Engenharia Backend &amp; Sistemas com IA
+                            CEO da FixTeam
                         </div>
 
-                        <h1 class="font-display font-bold text-3xl sm:text-4xl md:text-5xl text-white tracking-tight leading-[1.18] mb-5">
+                        <h1 class="font-display font-bold text-4xl sm:text-5xl xl:text-6xl text-white tracking-tight leading-[1.1] mb-5 [text-wrap:balance]">
                             Engenharia backend com <span class="text-brand-400">Python e FastAPI</span>
                         </h1>
 
@@ -205,23 +205,31 @@
                         </p>
 
                         <!-- Action Buttons -->
-                        <div class="flex flex-wrap gap-4 items-center">
+                        <div class="flex flex-wrap gap-3 items-center">
                             <a href="#projetos" class="inline-flex items-center gap-2 rounded-lg bg-brand-600 hover:bg-brand-500 px-5 py-3 text-sm font-semibold text-white shadow-xl shadow-brand-900/40 transition-all hover:shadow-brand-600/30 hover:-translate-y-0.5">
                                 <i class="fa-solid fa-layer-group" aria-hidden="true"></i> Ver projetos
                             </a>
                             <a href="#experiencia" class="inline-flex items-center gap-2 rounded-lg border border-white/15 bg-white/[0.04] hover:bg-white/[0.09] hover:border-white/25 px-5 py-3 text-sm font-medium text-white transition-all">
                                 Ver experiência
                             </a>
-                            <a href="https://github.com/Isaac-Foster" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-2 rounded-lg border border-white/15 bg-white/[0.04] hover:bg-white/[0.09] hover:border-white/25 px-5 py-3 text-sm font-medium text-white transition-all hover:-translate-y-0.5">
-                                <i class="fa-brands fa-github text-lg" aria-hidden="true"></i> GitHub (@Isaac-Foster)
+                        </div>
+                        <div class="mt-6 flex flex-wrap gap-x-5 gap-y-2 text-sm text-[#c7beb3]">
+                            <a href="https://github.com/Isaac-Foster" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-2 hover:text-white">
+                                <i class="fa-brands fa-github" aria-hidden="true"></i> GitHub
                             </a>
-                            <a href="https://linkedin.com/in/isack-foster" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-2 rounded-lg border border-white/15 bg-white/[0.04] hover:bg-white/[0.09] hover:border-white/25 px-5 py-3 text-sm font-medium text-white transition-all hover:-translate-y-0.5">
-                                <i class="fa-brands fa-linkedin text-lg text-sky-400" aria-hidden="true"></i> LinkedIn
+                            <a href="https://linkedin.com/in/isack-foster" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-2 hover:text-white">
+                                <i class="fa-brands fa-linkedin" aria-hidden="true"></i> LinkedIn
                             </a>
                         </div>
                     </div>
 
-
+                    <figure class="min-w-0 overflow-hidden rounded-2xl border border-brand-400/25 bg-[#171412] shadow-2xl shadow-black/40">
+                        <img src="assets/fixteam-gestor.png" width="1376" height="768" alt="Painel do FixTeam Gestor" fetchpriority="high" class="block w-full h-auto">
+                        <figcaption class="flex flex-wrap items-center gap-x-3 gap-y-1 border-t border-white/10 px-4 py-3">
+                            <span class="font-display text-sm font-semibold text-white">FixTeam Gestor</span>
+                            <span class="text-sm text-[#c7beb3]">Prospecção B2B e CRM</span>
+                        </figcaption>
+                    </figure>
                 </div>
             </div>
         </section>
@@ -268,7 +276,7 @@
                         <!-- CARD 1: FixTeam Gestor -->
                         <article class="project-card flex-shrink-0 w-full lg:w-[calc(50%-12px)] snap-start glass-card rounded-2xl overflow-hidden flex flex-col group border border-white/10" data-category="enterprise rpa">
                             <div class="relative w-full h-48 sm:h-52 overflow-hidden bg-black">
-                                <img src="assets/fixteam-gestor.png" alt="FixTeam Gestor Cockpit B2B" class="w-full h-full object-cover object-top transform group-hover:scale-105 transition-transform duration-500 opacity-90 group-hover:opacity-100">
+                                <img loading="lazy" decoding="async" src="assets/fixteam-gestor.png" alt="FixTeam Gestor Cockpit B2B" class="w-full h-full object-cover object-top transform group-hover:scale-105 transition-transform duration-500 opacity-90 group-hover:opacity-100">
                                 <div class="absolute inset-0 bg-gradient-to-t from-[#12100e] via-transparent to-black/40"></div>
                                 <div class="absolute top-3.5 left-3.5 flex flex-wrap gap-2">
                                     <span class="inline-flex items-center gap-1.5 rounded-full bg-black/70 backdrop-blur-md border border-amber-500/40 px-3 py-1 font-mono text-[11px] font-semibold text-amber-300">
@@ -326,7 +334,7 @@
                         <!-- CARD 2: G2 Extratos Bancários -->
                         <article class="project-card flex-shrink-0 w-full lg:w-[calc(50%-12px)] snap-start glass-card rounded-2xl overflow-hidden flex flex-col group border border-white/10" data-category="enterprise">
                             <div class="relative w-full h-48 sm:h-52 overflow-hidden bg-black">
-                                <img src="assets/g2-extract.png" alt="G2 Extratos Bancários" class="w-full h-full object-cover object-center transform group-hover:scale-105 transition-transform duration-500 opacity-90 group-hover:opacity-100">
+                                <img loading="lazy" decoding="async" src="assets/g2-extract.png" alt="G2 Extratos Bancários" class="w-full h-full object-cover object-center transform group-hover:scale-105 transition-transform duration-500 opacity-90 group-hover:opacity-100">
                                 <div class="absolute inset-0 bg-gradient-to-t from-[#12100e] via-transparent to-black/40"></div>
                                 <div class="absolute top-3.5 left-3.5 flex flex-wrap gap-2">
                                     <span class="inline-flex items-center gap-1.5 rounded-full bg-black/70 backdrop-blur-md border border-emerald-500/40 px-3 py-1 font-mono text-[11px] font-semibold text-emerald-300">
@@ -384,7 +392,7 @@
                         <!-- CARD 3: Ponto Inteligente -->
                         <article class="project-card flex-shrink-0 w-full lg:w-[calc(50%-12px)] snap-start glass-card rounded-2xl overflow-hidden flex flex-col group border border-white/10" data-category="enterprise">
                             <div class="relative w-full h-48 sm:h-52 overflow-hidden bg-black">
-                                <img src="assets/ponto-inteligente.jpg" alt="Ponto Inteligente Dashboard" class="w-full h-full object-cover object-top transform group-hover:scale-105 transition-transform duration-500 opacity-90 group-hover:opacity-100">
+                                <img loading="lazy" decoding="async" src="assets/ponto-inteligente.jpg" alt="Ponto Inteligente Dashboard" class="w-full h-full object-cover object-top transform group-hover:scale-105 transition-transform duration-500 opacity-90 group-hover:opacity-100">
                                 <div class="absolute inset-0 bg-gradient-to-t from-[#12100e] via-transparent to-black/40"></div>
                                 <div class="absolute top-3.5 left-3.5 flex flex-wrap gap-2">
                                     <span class="inline-flex items-center gap-1.5 rounded-full bg-black/70 backdrop-blur-md border border-emerald-500/40 px-3 py-1 font-mono text-[11px] font-semibold text-emerald-300">
@@ -442,7 +450,7 @@
                         <!-- CARD 4: VIPHub / FindUs -->
                         <article class="project-card flex-shrink-0 w-full lg:w-[calc(50%-12px)] snap-start glass-card rounded-2xl overflow-hidden flex flex-col group border border-white/10" data-category="enterprise bots">
                             <div class="relative w-full h-48 sm:h-52 overflow-hidden bg-black">
-                                <img src="assets/viphub-banner.png" alt="VIPHub SaaS para Grupos VIP" class="w-full h-full object-cover object-center transform group-hover:scale-105 transition-transform duration-500 opacity-90 group-hover:opacity-100">
+                                <img loading="lazy" decoding="async" src="assets/viphub-banner.png" alt="VIPHub SaaS para Grupos VIP" class="w-full h-full object-cover object-center transform group-hover:scale-105 transition-transform duration-500 opacity-90 group-hover:opacity-100">
                                 <div class="absolute inset-0 bg-gradient-to-t from-[#12100e] via-transparent to-black/40"></div>
                                 <div class="absolute top-3.5 left-3.5 flex flex-wrap gap-2">
                                     <span class="inline-flex items-center gap-1.5 rounded-full bg-black/70 backdrop-blur-md border border-indigo-500/40 px-3 py-1 font-mono text-[11px] font-semibold text-indigo-300">
@@ -500,7 +508,7 @@
                         <!-- CARD 5: ClickPto Contabilidade v2 -->
                         <article class="project-card flex-shrink-0 w-full lg:w-[calc(50%-12px)] snap-start glass-card rounded-2xl overflow-hidden flex flex-col group border border-white/10" data-category="enterprise">
                             <div class="relative w-full h-48 sm:h-52 overflow-hidden bg-black">
-                                <img src="assets/clickpto-contabilidade.jpg" alt="ClickPto Contabilidade v2" class="w-full h-full object-cover object-center transform group-hover:scale-105 transition-transform duration-500 opacity-90 group-hover:opacity-100">
+                                <img loading="lazy" decoding="async" src="assets/clickpto-contabilidade.jpg" alt="ClickPto Contabilidade v2" class="w-full h-full object-cover object-center transform group-hover:scale-105 transition-transform duration-500 opacity-90 group-hover:opacity-100">
                                 <div class="absolute inset-0 bg-gradient-to-t from-[#12100e] via-transparent to-black/40"></div>
                                 <div class="absolute top-3.5 left-3.5 flex flex-wrap gap-2">
                                     <span class="inline-flex items-center gap-1.5 rounded-full bg-black/70 backdrop-blur-md border border-brand-500/40 px-3 py-1 font-mono text-[11px] font-semibold text-brand-300">
@@ -558,7 +566,7 @@
                         <!-- CARD 6: Licitize & DS-160 -->
                         <article class="project-card flex-shrink-0 w-full lg:w-[calc(50%-12px)] snap-start glass-card rounded-2xl overflow-hidden flex flex-col group border border-white/10" data-category="enterprise rpa">
                             <div class="relative w-full h-48 sm:h-52 overflow-hidden bg-black">
-                                <img src="assets/licitize-rpa.jpg" alt="Licitize & DS-160 RPAs" class="w-full h-full object-cover object-center transform group-hover:scale-105 transition-transform duration-500 opacity-90 group-hover:opacity-100">
+                                <img loading="lazy" decoding="async" src="assets/licitize-rpa.jpg" alt="Licitize & DS-160 RPAs" class="w-full h-full object-cover object-center transform group-hover:scale-105 transition-transform duration-500 opacity-90 group-hover:opacity-100">
                                 <div class="absolute inset-0 bg-gradient-to-t from-[#12100e] via-transparent to-black/40"></div>
                                 <div class="absolute top-3.5 left-3.5 flex flex-wrap gap-2">
                                     <span class="inline-flex items-center gap-1.5 rounded-full bg-black/70 backdrop-blur-md border border-blue-500/40 px-3 py-1 font-mono text-[11px] font-semibold text-blue-300">
@@ -616,7 +624,7 @@
                         <!-- CARD 7: Andreza Correios -->
                         <article class="project-card flex-shrink-0 w-full lg:w-[calc(50%-12px)] snap-start glass-card rounded-2xl overflow-hidden flex flex-col group border border-white/10" data-category="bots">
                             <div class="relative w-full h-48 sm:h-52 overflow-hidden bg-black">
-                                <img src="assets/andreza-correios.png" alt="Andreza Correios Telegram Bot" class="w-full h-full object-cover object-top transform group-hover:scale-105 transition-transform duration-500 opacity-90 group-hover:opacity-100">
+                                <img loading="lazy" decoding="async" src="assets/andreza-correios.png" alt="Andreza Correios Telegram Bot" class="w-full h-full object-cover object-top transform group-hover:scale-105 transition-transform duration-500 opacity-90 group-hover:opacity-100">
                                 <div class="absolute inset-0 bg-gradient-to-t from-[#12100e] via-transparent to-black/40"></div>
                                 <div class="absolute top-3.5 left-3.5 flex flex-wrap gap-2">
                                     <span class="inline-flex items-center gap-1.5 rounded-full bg-black/70 backdrop-blur-md border border-amber-500/40 px-3 py-1 font-mono text-[11px] font-semibold text-amber-300">
@@ -725,7 +733,7 @@
                 </div>
 
                 <!-- Carousel Dot Indicators -->
-                <div id="carousel-dots" class="flex justify-center items-center gap-2 mt-4" aria-hidden="true"></div>
+                <div id="carousel-dots" class="flex justify-center items-center gap-2 mt-4" role="group" aria-label="Selecionar projeto"></div>
 
             </div>
         </section>
