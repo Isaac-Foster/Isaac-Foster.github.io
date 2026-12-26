@@ -4,7 +4,12 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Isack Vitor | Desenvolvedor Backend e Full Stack</title>
-    <meta name="description" content="Portfólio de Isack Vitor, desenvolvedor backend e full stack. Conheça projetos de APIs, integrações financeiras e automação com OCR e IA.">
+    <meta name="description" content="Portfólio de Isack Vitor, desenvolvedor backend e full stack. Projetos em Python, FastAPI, React, integrações financeiras, OCR, automação e IoT.">
+    <link rel="canonical" href="https://isaac-foster.github.io/">
+    <meta property="og:type" content="website">
+    <meta property="og:title" content="Isack Vitor | Desenvolvedor Backend e Full Stack">
+    <meta property="og:description" content="Conheça meus projetos de software, integrações financeiras, automação e IoT.">
+    <meta property="og:url" content="https://isaac-foster.github.io/">
     <link rel="shortcut icon" href="image.ico" type="image/x-icon">
     
     <!-- Tailwind CSS CDN -->
@@ -135,6 +140,10 @@
         }
 
         /* Carousel no-scrollbar */
+        @media (prefers-reduced-motion: reduce) {
+            html, #projects-track { scroll-behavior: auto !important; }
+            *, *::before, *::after { animation-duration: 0.01ms !important; transition-duration: 0.01ms !important; }
+        }
         .no-scrollbar::-webkit-scrollbar {
             display: none;
         }
@@ -162,7 +171,7 @@
             <div class="flex items-center gap-3 justify-self-end lg:col-start-3 lg:row-start-1">
                 <div class="hidden xl:inline-flex items-center gap-2 rounded-full border border-emerald-500/25 bg-emerald-500/10 px-3 py-1 text-xs font-medium text-emerald-400">
                     <span class="w-2 h-2 rounded-full bg-emerald-400 animate-pulse-dot"></span>
-                    Disponível para novos projetos
+                    Disponibilidade imediata
                 </div>
                 <a href="https://wa.me/5527988090038" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-2 rounded-lg bg-brand-600 hover:bg-brand-500 px-4 py-2 text-sm font-semibold text-white shadow-lg shadow-brand-900/30 transition-all hover:shadow-brand-600/30 hover:-translate-y-0.5" aria-label="Contato via WhatsApp">
                     <i class="fa-brands fa-whatsapp text-base" aria-hidden="true"></i>
@@ -201,8 +210,10 @@
                         </h1>
 
                         <p class="text-[#c7beb3] text-base sm:text-lg font-normal leading-relaxed mb-8 max-w-2xl">
-                            Desenvolvo APIs e sistemas web, com foco em integrações financeiras, conciliação de pagamentos e automação de documentos com OCR e IA.
+                            Construo APIs e sistemas web com Python, FastAPI e React. Tenho experiência com sistemas em produção, integrações financeiras, conciliação de pagamentos e automação de documentos com OCR e IA.
                         </p>
+
+                        <p class="mb-5 text-sm text-emerald-300 font-medium">Aberto a oportunidades remotas e projetos de tecnologia em Grande Vitória (ES).</p>
 
                         <!-- Action Buttons -->
                         <div class="flex flex-wrap gap-3 items-center">
@@ -224,10 +235,10 @@
                     </div>
 
                     <figure class="min-w-0 overflow-hidden rounded-2xl border border-brand-400/25 bg-[#171412] shadow-2xl shadow-black/40">
-                        <img src="assets/fixteam-gestor.png" width="1376" height="768" alt="Painel do FixTeam Gestor" fetchpriority="high" class="block w-full h-auto">
+                        <img src="assets/g2-extract.png" width="1376" height="768" alt="Interface do G2 Extratos Bancários" fetchpriority="high" class="block w-full h-auto">
                         <figcaption class="flex flex-wrap items-center gap-x-3 gap-y-1 border-t border-white/10 px-4 py-3">
-                            <span class="font-display text-sm font-semibold text-white">FixTeam Gestor</span>
-                            <span class="text-sm text-[#c7beb3]">Prospecção B2B e CRM</span>
+                            <a href="#g2-extratos" class="font-display text-sm font-semibold text-white hover:text-brand-400">G2 Extratos Bancários</a>
+                            <span class="text-sm text-[#c7beb3]">OCR, automação e integração com ERP</span>
                         </figcaption>
                     </figure>
                 </div>
@@ -254,6 +265,7 @@
                             <button type="button" class="filter-btn px-3.5 py-1.5 rounded-lg border border-white/10 bg-white/[0.04] text-xs font-medium text-[#c4bbb0] hover:text-white transition-all" data-filter="enterprise">SaaS &amp; B2B</button>
                             <button type="button" class="filter-btn px-3.5 py-1.5 rounded-lg border border-white/10 bg-white/[0.04] text-xs font-medium text-[#c4bbb0] hover:text-white transition-all" data-filter="bots">Bots &amp; Canais</button>
                             <button type="button" class="filter-btn px-3.5 py-1.5 rounded-lg border border-white/10 bg-white/[0.04] text-xs font-medium text-[#c4bbb0] hover:text-white transition-all" data-filter="rpa">RPAs</button>
+                            <button type="button" class="filter-btn px-3.5 py-1.5 rounded-lg border border-white/10 bg-white/[0.04] text-xs font-medium text-[#c4bbb0] hover:text-white transition-all" data-filter="iot">IoT &amp; IA</button>
                         </div>
 
                         <!-- Carousel Prev / Next Navigation -->
@@ -261,7 +273,7 @@
                             <button id="carousel-prev" type="button" aria-label="Card anterior" class="w-8 h-8 rounded-lg border border-white/15 bg-white/[0.05] hover:bg-white/[0.12] hover:border-brand-500/40 text-white flex items-center justify-center transition-all disabled:opacity-30 disabled:cursor-not-allowed">
                                 <i class="fa-solid fa-chevron-left text-xs" aria-hidden="true"></i>
                             </button>
-                            <span id="carousel-counter" class="font-mono text-xs text-[#a89e90] px-1 min-w-[50px] text-center">01 / 08</span>
+                            <span aria-live="polite" id="carousel-counter" class="font-mono text-xs text-[#a89e90] px-1 min-w-[50px] text-center">01 / 10</span>
                             <button id="carousel-next" type="button" aria-label="Próximo card" class="w-8 h-8 rounded-lg border border-white/15 bg-white/[0.05] hover:bg-white/[0.12] hover:border-brand-500/40 text-white flex items-center justify-center transition-all disabled:opacity-30 disabled:cursor-not-allowed">
                                 <i class="fa-solid fa-chevron-right text-xs" aria-hidden="true"></i>
                             </button>
@@ -271,19 +283,19 @@
 
                 <!-- Carousel Viewport & Track -->
                 <div class="relative">
-                    <div id="projects-track" class="flex gap-6 overflow-x-auto scroll-smooth snap-x snap-mandatory pb-4 no-scrollbar">
+                    <div id="projects-track" tabindex="0" role="region" aria-label="Carrossel de projetos" class="flex gap-6 overflow-x-auto scroll-smooth snap-x snap-mandatory pb-4 no-scrollbar">
                         
-                        <!-- CARD 1: FixTeam Gestor -->
-                        <article class="project-card flex-shrink-0 w-full lg:w-[calc(50%-12px)] snap-start glass-card rounded-2xl overflow-hidden flex flex-col group border border-white/10" data-category="enterprise rpa">
+                        <!-- CARD 5: ClickPto Contabilidade v2 -->
+                        <article id="clickpto" class="project-card flex-shrink-0 w-full lg:w-[calc(50%-12px)] snap-start glass-card rounded-2xl overflow-hidden flex flex-col group border border-white/10" data-category="enterprise">
                             <div class="relative w-full h-48 sm:h-52 overflow-hidden bg-black">
-                                <img loading="lazy" decoding="async" src="assets/fixteam-gestor.png" alt="FixTeam Gestor Cockpit B2B" class="w-full h-full object-cover object-top transform group-hover:scale-105 transition-transform duration-500 opacity-90 group-hover:opacity-100">
+                                <img loading="lazy" decoding="async" src="assets/clickpto-contabilidade.jpg" alt="ClickPto Contabilidade v2" class="w-full h-full object-cover object-center transform group-hover:scale-105 transition-transform duration-500 opacity-90 group-hover:opacity-100">
                                 <div class="absolute inset-0 bg-gradient-to-t from-[#12100e] via-transparent to-black/40"></div>
                                 <div class="absolute top-3.5 left-3.5 flex flex-wrap gap-2">
-                                    <span class="inline-flex items-center gap-1.5 rounded-full bg-black/70 backdrop-blur-md border border-amber-500/40 px-3 py-1 font-mono text-[11px] font-semibold text-amber-300">
-                                        <i class="fa-solid fa-crown text-amber-400 text-xs"></i> CEO · 2 Clientes Ativos
+                                    <span class="inline-flex items-center gap-1.5 rounded-full bg-black/70 backdrop-blur-md border border-brand-500/40 px-3 py-1 font-mono text-[11px] font-semibold text-brand-300">
+                                        <i class="fa-solid fa-building-columns text-xs"></i> Fintech &amp; Crypto
                                     </span>
                                     <span class="inline-flex items-center gap-1.5 rounded-full bg-brand-950/80 backdrop-blur-md border border-brand-500/40 px-2.5 py-1 font-mono text-[11px] font-medium text-brand-300">
-                                        ● Cockpit B2B
+                                        ● Multi-Tenancy
                                     </span>
                                 </div>
                             </div>
@@ -292,47 +304,48 @@
                                 <div>
                                     <div class="flex items-start justify-between gap-3 mb-2">
                                         <div>
-                                            <p class="font-mono text-xs text-amber-400 font-medium uppercase">Prospecção B2B &amp; CRM Inteligente</p>
-                                            <h3 class="font-display font-bold text-xl sm:text-2xl text-white group-hover:text-amber-300 transition-colors">FixTeam Gestor</h3>
+                                            <p class="font-mono text-xs text-brand-400 font-medium uppercase">Fintech &amp; Ledgers Contábeis</p>
+                                            <h3 class="font-display font-bold text-xl sm:text-2xl text-white group-hover:text-brand-300 transition-colors">ClickPto Contabilidade v2</h3>
                                         </div>
-                                        <div class="w-9 h-9 rounded-lg bg-amber-950/60 border border-amber-500/30 flex items-center justify-center text-amber-400 shrink-0">
-                                            <i class="fa-solid fa-chart-line text-sm" aria-hidden="true"></i>
+                                        <div class="w-9 h-9 rounded-lg bg-brand-950/60 border border-brand-500/30 flex items-center justify-center text-brand-400 shrink-0">
+                                            <i class="fa-solid fa-coins text-sm" aria-hidden="true"></i>
                                         </div>
                                     </div>
 
                                     <p class="text-[#c4bbb0] text-sm leading-relaxed mb-3">
-                                        Cockpit corporativo de prospecção autônoma e CRM em operação contínua com <strong class="text-white">2 clientes corporativos ativos</strong>.
+                                        Desenvolvi o núcleo contábil e financeiro do grupo Alpha Solux para reduzir operações manuais e preservar a consistência das transações.
                                     </p>
 
                                     <ul class="text-[#a89e90] text-xs leading-relaxed space-y-1 mb-4 list-disc list-inside">
-                                        <li>Busca ativa via APIs oficiais de <strong>Google Maps (Places)</strong> e <strong>Brave Search</strong></li>
-                                        <li>Diagnóstico de sites com IA e geração automática de pitch comercial</li>
-                                        <li>Esteira multicanal com envio de <strong>Cold E-mail</strong> e <strong>automação de WhatsApp</strong></li>
-                                        <li>Faturamento com <strong>PIX dinâmico (QR Code)</strong> e conciliação por webhooks</li>
+                                        <li>Migração para PostgreSQL: chaves estrangeiras, índices e isolamento multiempresa</li>
+                                        <li>Ledger append-only e partidas dobradas para rastreabilidade das operações</li>
+                                        <li>Integrações de pagamentos e Split Pix com identificadores de transação e proteção contra duplicidade</li>
+                                        <li>Atualizações em tempo real via <strong>Redis Pub/Sub e SSE</strong></li>
+                                        <li>Deploy automatizado com Coolify, Docker, AWS ECR e GitHub Actions</li>
                                     </ul>
 
                                     <div class="flex flex-wrap gap-1.5 mb-5">
                                         <span class="px-2 py-0.5 rounded bg-white/[0.06] border border-white/10 font-mono text-[11px] text-white">FastAPI</span>
-                                        <span class="px-2 py-0.5 rounded bg-amber-950/50 border border-amber-500/30 font-mono text-[11px] text-amber-300">Google &amp; Brave API</span>
-                                        <span class="px-2 py-0.5 rounded bg-emerald-950/50 border border-emerald-500/30 font-mono text-[11px] text-emerald-300">WhatsApp Automation</span>
-                                        <span class="px-2 py-0.5 rounded bg-white/[0.06] border border-white/10 font-mono text-[11px] text-white">Pitch AI</span>
-                                        <span class="px-2 py-0.5 rounded bg-white/[0.06] border border-white/10 font-mono text-[11px] text-white">pgvector</span>
+                                        <span class="px-2 py-0.5 rounded bg-white/[0.06] border border-white/10 font-mono text-[11px] text-white">Multi-Tenancy</span>
+                                        <span class="px-2 py-0.5 rounded bg-white/[0.06] border border-white/10 font-mono text-[11px] text-white">Split Pix</span>
+                                        <span class="px-2 py-0.5 rounded bg-white/[0.06] border border-white/10 font-mono text-[11px] text-white">Redis SSE</span>
+                                        <span class="px-2 py-0.5 rounded bg-white/[0.06] border border-white/10 font-mono text-[11px] text-white">Coolify CI/CD</span>
                                     </div>
                                 </div>
 
                                 <div class="flex flex-wrap gap-2 pt-3.5 border-t border-white/[0.07]">
-                                    <span class="inline-flex items-center gap-1.5 rounded-lg bg-amber-950/80 border border-amber-500/30 px-3 py-1.5 text-xs font-semibold text-amber-300">
-                                        <i class="fa-solid fa-crown text-amber-400"></i> CEO FixTeam
+                                    <span class="inline-flex items-center gap-1.5 rounded-lg bg-brand-950/80 border border-brand-500/30 px-3 py-1.5 text-xs font-semibold text-brand-300">
+                                        <i class="fa-solid fa-building-columns text-brand-400"></i> Core Contábil
                                     </span>
                                     <span class="inline-flex items-center gap-1.5 rounded-lg border border-white/10 bg-white/[0.04] px-3 py-1.5 text-xs text-[#c4bbb0]">
-                                        <i class="fa-solid fa-shield-halved text-brand-400"></i> Cockpit B2B Ativo
+                                        <i class="fa-solid fa-bolt text-brand-400"></i> Alpha Solux
                                     </span>
                                 </div>
                             </div>
                         </article>
 
                         <!-- CARD 2: G2 Extratos Bancários -->
-                        <article class="project-card flex-shrink-0 w-full lg:w-[calc(50%-12px)] snap-start glass-card rounded-2xl overflow-hidden flex flex-col group border border-white/10" data-category="enterprise">
+                        <article id="g2-extratos" class="project-card flex-shrink-0 w-full lg:w-[calc(50%-12px)] snap-start glass-card rounded-2xl overflow-hidden flex flex-col group border border-white/10" data-category="enterprise">
                             <div class="relative w-full h-48 sm:h-52 overflow-hidden bg-black">
                                 <img loading="lazy" decoding="async" src="assets/g2-extract.png" alt="G2 Extratos Bancários" class="w-full h-full object-cover object-center transform group-hover:scale-105 transition-transform duration-500 opacity-90 group-hover:opacity-100">
                                 <div class="absolute inset-0 bg-gradient-to-t from-[#12100e] via-transparent to-black/40"></div>
@@ -389,8 +402,220 @@
                             </div>
                         </article>
 
+                        <!-- CARD 4: VIPHub / FindUs -->
+                        <article id="viphub" class="project-card flex-shrink-0 w-full lg:w-[calc(50%-12px)] snap-start glass-card rounded-2xl overflow-hidden flex flex-col group border border-white/10" data-category="enterprise bots">
+                            <div class="relative w-full h-48 sm:h-52 overflow-hidden bg-black">
+                                <img loading="lazy" decoding="async" src="assets/viphub-banner.png" alt="VIPHub SaaS para Grupos VIP" class="w-full h-full object-cover object-center transform group-hover:scale-105 transition-transform duration-500 opacity-90 group-hover:opacity-100">
+                                <div class="absolute inset-0 bg-gradient-to-t from-[#12100e] via-transparent to-black/40"></div>
+                                <div class="absolute top-3.5 left-3.5 flex flex-wrap gap-2">
+                                    <span class="inline-flex items-center gap-1.5 rounded-full bg-black/70 backdrop-blur-md border border-indigo-500/40 px-3 py-1 font-mono text-[11px] font-semibold text-indigo-300">
+                                        <i class="fa-solid fa-cube text-xs"></i> Em produção · SaaS
+                                    </span>
+                                    <span class="inline-flex items-center gap-1.5 rounded-full bg-indigo-950/80 backdrop-blur-md border border-indigo-500/40 px-2.5 py-1 font-mono text-[11px] font-medium text-indigo-300">
+                                        ● Monetização VIP
+                                    </span>
+                                </div>
+                            </div>
+
+                            <div class="p-5 sm:p-6 flex-1 flex flex-col justify-between">
+                                <div>
+                                    <div class="flex items-start justify-between gap-3 mb-2">
+                                        <div>
+                                            <p class="font-mono text-xs text-indigo-400 font-medium uppercase">Ecossistema SaaS &amp; Comunidades VIP</p>
+                                            <h3 class="font-display font-bold text-xl sm:text-2xl text-white group-hover:text-indigo-300 transition-colors">VIPHub / FindUs</h3>
+                                        </div>
+                                        <div class="w-9 h-9 rounded-lg bg-indigo-950/60 border border-indigo-500/30 flex items-center justify-center text-indigo-400 shrink-0">
+                                            <i class="fa-solid fa-gem text-sm" aria-hidden="true"></i>
+                                        </div>
+                                    </div>
+
+                                    <p class="text-[#c4bbb0] text-sm leading-relaxed mb-3">
+                                        Plataforma SaaS self-hosted para monetização e gestão de grupos VIP no <strong class="text-white">Telegram, Discord e WhatsApp</strong>.
+                                    </p>
+
+                                    <ul class="text-[#a89e90] text-xs leading-relaxed space-y-1 mb-4 list-disc list-inside">
+                                        <li>Vitrine com <strong>ranking Top 100</strong> e leilão diário contínuo por visibilidade</li>
+                                        <li>Gestão de assinaturas com liberação e banimento automático via bots</li>
+                                        <li><strong>Mural freelance</strong> para publicação de demandas com propostas sigilosas</li>
+                                        <li>Controle de acesso por papéis e integração de pagamentos via Pix</li>
+                                    </ul>
+
+                                    <div class="flex flex-wrap gap-1.5 mb-5">
+                                        <span class="px-2 py-0.5 rounded bg-white/[0.06] border border-white/10 font-mono text-[11px] text-white">FastAPI Hexagonal</span>
+                                        <span class="px-2 py-0.5 rounded bg-white/[0.06] border border-white/10 font-mono text-[11px] text-white">React 19 &amp; TS</span>
+                                        <span class="px-2 py-0.5 rounded bg-indigo-950/50 border border-indigo-500/30 font-mono text-[11px] text-indigo-300">Top 100 &amp; Leilão</span>
+                                        <span class="px-2 py-0.5 rounded bg-white/[0.06] border border-white/10 font-mono text-[11px] text-white">Telegram &amp; Discord Bots</span>
+                                        <span class="px-2 py-0.5 rounded bg-white/[0.06] border border-white/10 font-mono text-[11px] text-white">PostgreSQL &amp; Redis</span>
+                                    </div>
+                                </div>
+
+                                <div class="flex flex-wrap gap-2 pt-3.5 border-t border-white/[0.07]">
+                                    <a href="https://viphub.fixteam.us" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-2 rounded-lg bg-indigo-600 hover:bg-indigo-500 px-3.5 py-1.5 text-xs font-semibold text-white transition-all shadow-md shadow-indigo-900/30">
+                                        <i class="fa-solid fa-arrow-up-right-from-square text-xs"></i> Acessar viphub.fixteam.us
+                                    </a>
+                                    <span class="inline-flex items-center gap-1.5 rounded-lg border border-white/10 bg-white/[0.04] px-3.5 py-1.5 text-xs text-[#c4bbb0]">
+                                        <i class="fa-solid fa-cube text-indigo-400"></i> Em produção · SaaS
+                                    </span>
+                                </div>
+                            </div>
+                        </article>
+
+                        <!-- CARD: AquaSafe &amp; Deméter -->
+                        <article id="aquasafe" class="project-card flex-shrink-0 w-full lg:w-[calc(50%-12px)] snap-start glass-card rounded-2xl overflow-hidden flex flex-col group border border-white/10" data-category="iot">
+                            <div class="relative w-full h-48 sm:h-52 overflow-hidden bg-[#15120e] flex items-center justify-center p-6 border-b border-white/[0.06]">
+                                <div class="w-20 h-20 rounded-2xl bg-cyan-950/60 border border-cyan-500/40 flex items-center justify-center text-cyan-400 shadow-xl">
+                                    <i class="fa-solid fa-seedling text-4xl" aria-hidden="true"></i>
+                                </div>
+                                <span class="absolute top-3.5 left-3.5 inline-flex items-center rounded-full bg-cyan-950/80 border border-cyan-500/40 px-3 py-1 font-mono text-[11px] text-cyan-300">Protótipo pessoal</span>
+                            </div>
+                            <div class="p-5 sm:p-6 flex-1 flex flex-col justify-between">
+                                <div>
+                                    <p class="font-mono text-xs text-cyan-400 font-medium uppercase">IoT · Telemetria · IA aplicada</p>
+                                    <h3 class="font-display font-bold text-xl sm:text-2xl text-white mb-3">AquaSafe &amp; Deméter</h3>
+                                    <p class="text-[#c4bbb0] text-sm leading-relaxed mb-3">Sistema modular para monitorar condições de água e energia de pequenos produtores, com foco em alertas e operação com conectividade instável.</p>
+                                    <ul class="text-[#a89e90] text-xs leading-relaxed space-y-1 mb-4 list-disc list-inside"><li>ESP32-S3 com firmware, comunicação Wi-Fi, OTA e envio periódico de telemetria</li><li>Protótipo de bancada com dados simulados; sensores de água e energia previstos, ainda sem validação de campo.</li><li>Deméter: módulo de IA desenvolvido em paralelo para interpretar leituras e explicar alertas</li></ul>
+                                    <div class="flex flex-wrap gap-1.5 mb-5"><span class="px-2 py-0.5 rounded bg-white/[0.06] border border-white/10 font-mono text-[11px] text-white">ESP32-S3</span><span class="px-2 py-0.5 rounded bg-white/[0.06] border border-white/10 font-mono text-[11px] text-white">C</span><span class="px-2 py-0.5 rounded bg-white/[0.06] border border-white/10 font-mono text-[11px] text-white">Go</span><span class="px-2 py-0.5 rounded bg-white/[0.06] border border-white/10 font-mono text-[11px] text-white">PostgreSQL</span><span class="px-2 py-0.5 rounded bg-white/[0.06] border border-white/10 font-mono text-[11px] text-white">React / TypeScript</span></div>
+                                </div>
+                                <p class="text-xs text-[#a89e90] pt-3 border-t border-white/10">Em desenvolvimento. Ainda sem piloto de campo.</p>
+                            </div>
+                        </article>
+
+                        <!-- CARD 1: FixTeam Gestor -->
+                        <article id="fixteam-gestor" class="project-card flex-shrink-0 w-full lg:w-[calc(50%-12px)] snap-start glass-card rounded-2xl overflow-hidden flex flex-col group border border-white/10" data-category="enterprise rpa">
+                            <div class="relative w-full h-48 sm:h-52 overflow-hidden bg-black">
+                                <img loading="lazy" decoding="async" src="assets/fixteam-gestor.png" alt="FixTeam Gestor Cockpit B2B" class="w-full h-full object-cover object-top transform group-hover:scale-105 transition-transform duration-500 opacity-90 group-hover:opacity-100">
+                                <div class="absolute inset-0 bg-gradient-to-t from-[#12100e] via-transparent to-black/40"></div>
+                                <div class="absolute top-3.5 left-3.5 flex flex-wrap gap-2">
+                                    <span class="inline-flex items-center gap-1.5 rounded-full bg-black/70 backdrop-blur-md border border-amber-500/40 px-3 py-1 font-mono text-[11px] font-semibold text-amber-300">
+                                        <i class="fa-solid fa-code text-amber-400 text-xs" aria-hidden="true"></i> Projeto independente
+                                    </span>
+                                    <span class="inline-flex items-center gap-1.5 rounded-full bg-brand-950/80 backdrop-blur-md border border-brand-500/40 px-2.5 py-1 font-mono text-[11px] font-medium text-brand-300">
+                                        ● Cockpit B2B
+                                    </span>
+                                </div>
+                            </div>
+
+                            <div class="p-5 sm:p-6 flex-1 flex flex-col justify-between">
+                                <div>
+                                    <div class="flex items-start justify-between gap-3 mb-2">
+                                        <div>
+                                            <p class="font-mono text-xs text-amber-400 font-medium uppercase">Prospecção B2B &amp; CRM Inteligente</p>
+                                            <h3 class="font-display font-bold text-xl sm:text-2xl text-white group-hover:text-amber-300 transition-colors">FixTeam Gestor</h3>
+                                        </div>
+                                        <div class="w-9 h-9 rounded-lg bg-amber-950/60 border border-amber-500/30 flex items-center justify-center text-amber-400 shrink-0">
+                                            <i class="fa-solid fa-chart-line text-sm" aria-hidden="true"></i>
+                                        </div>
+                                    </div>
+
+                                    <p class="text-[#c4bbb0] text-sm leading-relaxed mb-3">
+                                        Aplicação B2B para centralizar prospecção comercial, CRM e faturamento.
+                                    </p>
+
+                                    <ul class="text-[#a89e90] text-xs leading-relaxed space-y-1 mb-4 list-disc list-inside">
+                                        <li>Busca ativa via APIs oficiais de <strong>Google Maps (Places)</strong> e <strong>Brave Search</strong></li>
+                                        <li>Diagnóstico de sites com IA e geração automática de pitch comercial</li>
+                                        <li>Organização de contatos e fluxos de comunicação multicanal</li>
+                                        <li>Faturamento com <strong>PIX dinâmico (QR Code)</strong> e conciliação por webhooks</li>
+                                    </ul>
+
+                                    <div class="flex flex-wrap gap-1.5 mb-5">
+                                        <span class="px-2 py-0.5 rounded bg-white/[0.06] border border-white/10 font-mono text-[11px] text-white">FastAPI</span>
+                                        <span class="px-2 py-0.5 rounded bg-amber-950/50 border border-amber-500/30 font-mono text-[11px] text-amber-300">Google &amp; Brave API</span>
+                                        <span class="px-2 py-0.5 rounded bg-emerald-950/50 border border-emerald-500/30 font-mono text-[11px] text-emerald-300">Integrações de mensageria</span>
+                                        <span class="px-2 py-0.5 rounded bg-white/[0.06] border border-white/10 font-mono text-[11px] text-white">Pitch AI</span>
+                                        <span class="px-2 py-0.5 rounded bg-white/[0.06] border border-white/10 font-mono text-[11px] text-white">pgvector</span>
+                                    </div>
+                                </div>
+
+                                <div class="flex flex-wrap gap-2 pt-3.5 border-t border-white/[0.07]">
+                                    <span class="inline-flex items-center gap-1.5 rounded-lg bg-amber-950/80 border border-amber-500/30 px-3 py-1.5 text-xs font-semibold text-amber-300">
+                                        <i class="fa-solid fa-code text-amber-400" aria-hidden="true"></i> Desenvolvimento independente
+                                    </span>
+                                    <span class="inline-flex items-center gap-1.5 rounded-lg border border-white/10 bg-white/[0.04] px-3 py-1.5 text-xs text-[#c4bbb0]">
+                                        <i class="fa-solid fa-shield-halved text-brand-400"></i> CRM e integrações
+                                    </span>
+                                </div>
+                            </div>
+                        </article>
+
+                        <!-- CARD 7: Andreza Correios -->
+                        <article id="andreza" class="project-card flex-shrink-0 w-full lg:w-[calc(50%-12px)] snap-start glass-card rounded-2xl overflow-hidden flex flex-col group border border-white/10" data-category="bots">
+                            <div class="relative w-full h-48 sm:h-52 overflow-hidden bg-black">
+                                <img loading="lazy" decoding="async" src="assets/andreza-correios.png" alt="Andreza Correios Telegram Bot" class="w-full h-full object-cover object-top transform group-hover:scale-105 transition-transform duration-500 opacity-90 group-hover:opacity-100">
+                                <div class="absolute inset-0 bg-gradient-to-t from-[#12100e] via-transparent to-black/40"></div>
+                                <div class="absolute top-3.5 left-3.5 flex flex-wrap gap-2">
+                                    <span class="inline-flex items-center gap-1.5 rounded-full bg-black/70 backdrop-blur-md border border-amber-500/40 px-3 py-1 font-mono text-[11px] font-semibold text-amber-300">
+                                        <i class="fa-solid fa-box text-xs"></i> Rastreio Automático
+                                    </span>
+                                    <span class="inline-flex items-center gap-1.5 rounded-full bg-emerald-950/80 backdrop-blur-md border border-emerald-500/40 px-2.5 py-1 font-mono text-[11px] font-medium text-emerald-300">
+                                        ● Bot Ativo
+                                    </span>
+                                </div>
+                            </div>
+
+                            <div class="p-5 sm:p-6 flex-1 flex flex-col justify-between">
+                                <div>
+                                    <div class="flex items-start justify-between gap-3 mb-2">
+                                        <div>
+                                            <p class="font-mono text-xs text-amber-400 font-medium uppercase">Bot de Mensageria &amp; Notificações</p>
+                                            <h3 class="font-display font-bold text-xl sm:text-2xl text-white group-hover:text-amber-300 transition-colors">Andreza Correios</h3>
+                                        </div>
+                                        <div class="w-9 h-9 rounded-lg bg-amber-950/60 border border-amber-500/30 flex items-center justify-center text-amber-400 shrink-0">
+                                            <i class="fa-solid fa-box-open text-sm" aria-hidden="true"></i>
+                                        </div>
+                                    </div>
+
+                                    <p class="text-[#c4bbb0] text-sm leading-relaxed mb-3">
+                                        Bot no Telegram para rastreamento automático de encomendas e notificações de mudanças de status.
+                                    </p>
+
+                                    <ul class="text-[#a89e90] text-xs leading-relaxed space-y-1 mb-4 list-disc list-inside">
+                                        <li>Consulta periódica a provedores de rastreamento, com notificações de novas movimentações</li>
+                                        <li>Persistência das encomendas e do histórico no PostgreSQL</li>
+                                        <li>Concorrência assíncrona em Telethon e httpx</li>
+                                    </ul>
+
+                                    <div class="flex flex-wrap gap-1.5 mb-5">
+                                        <span class="px-2 py-0.5 rounded bg-white/[0.06] border border-white/10 font-mono text-[11px] text-white">Telethon</span>
+                                        <span class="px-2 py-0.5 rounded bg-white/[0.06] border border-white/10 font-mono text-[11px] text-white">httpx Async</span>
+                                        <span class="px-2 py-0.5 rounded bg-white/[0.06] border border-white/10 font-mono text-[11px] text-white">PostgreSQL</span>
+                                        <span class="px-2 py-0.5 rounded bg-white/[0.06] border border-white/10 font-mono text-[11px] text-white">Docker</span>
+                                        <span class="px-2 py-0.5 rounded bg-white/[0.06] border border-white/10 font-mono text-[11px] text-white">AsyncIO</span>
+                                    </div>
+                                </div>
+
+                                <div class="flex flex-wrap gap-2 pt-3.5 border-t border-white/[0.07]">
+                                    <a href="https://t.me/Andreza_correios_bot" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-2 rounded-lg bg-amber-600 hover:bg-amber-500 px-3.5 py-1.5 text-xs font-semibold text-white transition-all shadow-md shadow-amber-900/30">
+                                        <i class="fa-brands fa-telegram text-sm"></i> Bot @Andreza_correios_bot
+                                    </a>
+                                    <a href="https://www.linkedin.com/posts/isack-foster_andreza-correios-share-7456446986091716608-0RxP" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-1.5 rounded-lg border border-white/15 bg-white/[0.05] hover:bg-white/[0.1] px-3 py-1.5 text-xs font-medium text-white transition-colors">
+                                        <i class="fa-brands fa-linkedin text-sm text-sky-400"></i> LinkedIn
+                                    </a>
+                                </div>
+                            </div>
+                        </article>
+
+                        <!-- CARD: AYU -->
+                        <article id="ayu" class="project-card flex-shrink-0 w-full lg:w-[calc(50%-12px)] snap-start glass-card rounded-2xl overflow-hidden flex flex-col group border border-white/10" data-category="bots">
+                            <div class="relative w-full h-48 sm:h-52 overflow-hidden bg-[#15120e] flex items-center justify-center p-6 border-b border-white/[0.06]">
+                                <img loading="lazy" decoding="async" src="assets/ayu-promotions.jpg" alt="Interface de promoções AYU" class="absolute inset-0 w-full h-full object-cover object-center">
+                                <div class="absolute inset-0 bg-gradient-to-t from-[#12100e] via-transparent to-black/40" aria-hidden="true"></div>
+                                <span class="absolute top-3.5 left-3.5 inline-flex items-center rounded-full bg-amber-950/80 border border-amber-500/40 px-3 py-1 font-mono text-[11px] text-amber-300">Bot de promoções</span>
+                            </div>
+                            <div class="p-5 sm:p-6 flex-1 flex flex-col justify-between">
+                                <div>
+                                    <p class="font-mono text-xs text-amber-400 font-medium uppercase">Radar de ofertas · Telegram</p>
+                                    <h3 class="font-display font-bold text-xl sm:text-2xl text-white mb-3">AYU</h3>
+                                    <p class="text-[#c4bbb0] text-sm leading-relaxed mb-3">Bot de ofertas e promoções que processa produtos, links e alertas de acordo com os interesses dos usuários.</p>
+                                    <ul class="text-[#a89e90] text-xs leading-relaxed space-y-1 mb-4 list-disc list-inside"><li>Integração com ofertas da Shopee e geração de links de afiliados</li><li>Filtros de produtos e preços, fila de envio e deduplicação de notificações</li></ul>
+                                    <div class="flex flex-wrap gap-1.5 mb-5"><span class="px-2 py-0.5 rounded bg-white/[0.06] border border-white/10 font-mono text-[11px] text-white">Python</span><span class="px-2 py-0.5 rounded bg-white/[0.06] border border-white/10 font-mono text-[11px] text-white">Redis</span><span class="px-2 py-0.5 rounded bg-white/[0.06] border border-white/10 font-mono text-[11px] text-white">AsyncIO</span><span class="px-2 py-0.5 rounded bg-white/[0.06] border border-white/10 font-mono text-[11px] text-white">Telegram API</span></div>
+                                </div>
+                                <a href="https://t.me/ayupromobot" target="_blank" rel="noopener noreferrer" class="inline-flex self-start items-center gap-2 rounded-lg bg-amber-600 hover:bg-amber-500 px-3.5 py-1.5 text-xs font-semibold text-white"><i class="fa-brands fa-telegram" aria-hidden="true"></i> Acessar AYU</a>
+                            </div>
+                        </article>
+
                         <!-- CARD 3: Ponto Inteligente -->
-                        <article class="project-card flex-shrink-0 w-full lg:w-[calc(50%-12px)] snap-start glass-card rounded-2xl overflow-hidden flex flex-col group border border-white/10" data-category="enterprise">
+                        <article id="ponto-inteligente" class="project-card flex-shrink-0 w-full lg:w-[calc(50%-12px)] snap-start glass-card rounded-2xl overflow-hidden flex flex-col group border border-white/10" data-category="enterprise">
                             <div class="relative w-full h-48 sm:h-52 overflow-hidden bg-black">
                                 <img loading="lazy" decoding="async" src="assets/ponto-inteligente.jpg" alt="Ponto Inteligente Dashboard" class="w-full h-full object-cover object-top transform group-hover:scale-105 transition-transform duration-500 opacity-90 group-hover:opacity-100">
                                 <div class="absolute inset-0 bg-gradient-to-t from-[#12100e] via-transparent to-black/40"></div>
@@ -447,124 +672,8 @@
                             </div>
                         </article>
 
-                        <!-- CARD 4: VIPHub / FindUs -->
-                        <article class="project-card flex-shrink-0 w-full lg:w-[calc(50%-12px)] snap-start glass-card rounded-2xl overflow-hidden flex flex-col group border border-white/10" data-category="enterprise bots">
-                            <div class="relative w-full h-48 sm:h-52 overflow-hidden bg-black">
-                                <img loading="lazy" decoding="async" src="assets/viphub-banner.png" alt="VIPHub SaaS para Grupos VIP" class="w-full h-full object-cover object-center transform group-hover:scale-105 transition-transform duration-500 opacity-90 group-hover:opacity-100">
-                                <div class="absolute inset-0 bg-gradient-to-t from-[#12100e] via-transparent to-black/40"></div>
-                                <div class="absolute top-3.5 left-3.5 flex flex-wrap gap-2">
-                                    <span class="inline-flex items-center gap-1.5 rounded-full bg-black/70 backdrop-blur-md border border-indigo-500/40 px-3 py-1 font-mono text-[11px] font-semibold text-indigo-300">
-                                        <i class="fa-solid fa-cube text-xs"></i> SaaS Self-Hosted
-                                    </span>
-                                    <span class="inline-flex items-center gap-1.5 rounded-full bg-indigo-950/80 backdrop-blur-md border border-indigo-500/40 px-2.5 py-1 font-mono text-[11px] font-medium text-indigo-300">
-                                        ● Monetização VIP
-                                    </span>
-                                </div>
-                            </div>
-
-                            <div class="p-5 sm:p-6 flex-1 flex flex-col justify-between">
-                                <div>
-                                    <div class="flex items-start justify-between gap-3 mb-2">
-                                        <div>
-                                            <p class="font-mono text-xs text-indigo-400 font-medium uppercase">Ecossistema SaaS &amp; Comunidades VIP</p>
-                                            <h3 class="font-display font-bold text-xl sm:text-2xl text-white group-hover:text-indigo-300 transition-colors">VIPHub / FindUs</h3>
-                                        </div>
-                                        <div class="w-9 h-9 rounded-lg bg-indigo-950/60 border border-indigo-500/30 flex items-center justify-center text-indigo-400 shrink-0">
-                                            <i class="fa-solid fa-gem text-sm" aria-hidden="true"></i>
-                                        </div>
-                                    </div>
-
-                                    <p class="text-[#c4bbb0] text-sm leading-relaxed mb-3">
-                                        Plataforma SaaS self-hosted para monetização e gestão de grupos VIP no <strong class="text-white">Telegram, Discord e WhatsApp</strong>.
-                                    </p>
-
-                                    <ul class="text-[#a89e90] text-xs leading-relaxed space-y-1 mb-4 list-disc list-inside">
-                                        <li>Vitrine com <strong>ranking Top 100</strong> e leilão diário contínuo por visibilidade</li>
-                                        <li>Gestão de assinaturas com liberação e banimento automático via bots</li>
-                                        <li><strong>Mural freelance</strong> para publicação de demandas com propostas sigilosas</li>
-                                        <li>Matriz RBAC para 8 personas e pagamentos automatizados via PIX recorrente</li>
-                                    </ul>
-
-                                    <div class="flex flex-wrap gap-1.5 mb-5">
-                                        <span class="px-2 py-0.5 rounded bg-white/[0.06] border border-white/10 font-mono text-[11px] text-white">FastAPI Hexagonal</span>
-                                        <span class="px-2 py-0.5 rounded bg-white/[0.06] border border-white/10 font-mono text-[11px] text-white">React 19 &amp; TS</span>
-                                        <span class="px-2 py-0.5 rounded bg-indigo-950/50 border border-indigo-500/30 font-mono text-[11px] text-indigo-300">Top 100 &amp; Leilão</span>
-                                        <span class="px-2 py-0.5 rounded bg-white/[0.06] border border-white/10 font-mono text-[11px] text-white">Telegram &amp; Discord Bots</span>
-                                        <span class="px-2 py-0.5 rounded bg-white/[0.06] border border-white/10 font-mono text-[11px] text-white">PostgreSQL &amp; Redis</span>
-                                    </div>
-                                </div>
-
-                                <div class="flex flex-wrap gap-2 pt-3.5 border-t border-white/[0.07]">
-                                    <a href="https://viphub.fixteam.us" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-2 rounded-lg bg-indigo-600 hover:bg-indigo-500 px-3.5 py-1.5 text-xs font-semibold text-white transition-all shadow-md shadow-indigo-900/30">
-                                        <i class="fa-solid fa-arrow-up-right-from-square text-xs"></i> Acessar viphub.fixteam.us
-                                    </a>
-                                    <span class="inline-flex items-center gap-1.5 rounded-lg border border-white/10 bg-white/[0.04] px-3.5 py-1.5 text-xs text-[#c4bbb0]">
-                                        <i class="fa-solid fa-cube text-indigo-400"></i> SaaS Self-Hosted
-                                    </span>
-                                </div>
-                            </div>
-                        </article>
-
-                        <!-- CARD 5: ClickPto Contabilidade v2 -->
-                        <article class="project-card flex-shrink-0 w-full lg:w-[calc(50%-12px)] snap-start glass-card rounded-2xl overflow-hidden flex flex-col group border border-white/10" data-category="enterprise">
-                            <div class="relative w-full h-48 sm:h-52 overflow-hidden bg-black">
-                                <img loading="lazy" decoding="async" src="assets/clickpto-contabilidade.jpg" alt="ClickPto Contabilidade v2" class="w-full h-full object-cover object-center transform group-hover:scale-105 transition-transform duration-500 opacity-90 group-hover:opacity-100">
-                                <div class="absolute inset-0 bg-gradient-to-t from-[#12100e] via-transparent to-black/40"></div>
-                                <div class="absolute top-3.5 left-3.5 flex flex-wrap gap-2">
-                                    <span class="inline-flex items-center gap-1.5 rounded-full bg-black/70 backdrop-blur-md border border-brand-500/40 px-3 py-1 font-mono text-[11px] font-semibold text-brand-300">
-                                        <i class="fa-solid fa-building-columns text-xs"></i> Fintech &amp; Crypto
-                                    </span>
-                                    <span class="inline-flex items-center gap-1.5 rounded-full bg-brand-950/80 backdrop-blur-md border border-brand-500/40 px-2.5 py-1 font-mono text-[11px] font-medium text-brand-300">
-                                        ● Multi-Tenancy
-                                    </span>
-                                </div>
-                            </div>
-
-                            <div class="p-5 sm:p-6 flex-1 flex flex-col justify-between">
-                                <div>
-                                    <div class="flex items-start justify-between gap-3 mb-2">
-                                        <div>
-                                            <p class="font-mono text-xs text-brand-400 font-medium uppercase">Fintech &amp; Ledgers Contábeis</p>
-                                            <h3 class="font-display font-bold text-xl sm:text-2xl text-white group-hover:text-brand-300 transition-colors">ClickPto Contabilidade v2</h3>
-                                        </div>
-                                        <div class="w-9 h-9 rounded-lg bg-brand-950/60 border border-brand-500/30 flex items-center justify-center text-brand-400 shrink-0">
-                                            <i class="fa-solid fa-coins text-sm" aria-hidden="true"></i>
-                                        </div>
-                                    </div>
-
-                                    <p class="text-[#c4bbb0] text-sm leading-relaxed mb-3">
-                                        Core contábil do grupo Alpha Solux com partidas dobradas e reconciliação fiscal em tempo real.
-                                    </p>
-
-                                    <ul class="text-[#a89e90] text-xs leading-relaxed space-y-1 mb-4 list-disc list-inside">
-                                        <li>Isolamento <strong>multi-tenant schema-per-tenant</strong> e conciliação de ledgers</li>
-                                        <li>Integrações financeiras com <strong>WebSockets de alto volume</strong> e Split Pix</li>
-                                        <li>Streaming reativo em tempo real via <strong>Redis Pub/Sub e SSE</strong></li>
-                                        <li>Deploy automatizado com Coolify, Docker, AWS ECR e GitHub Actions</li>
-                                    </ul>
-
-                                    <div class="flex flex-wrap gap-1.5 mb-5">
-                                        <span class="px-2 py-0.5 rounded bg-white/[0.06] border border-white/10 font-mono text-[11px] text-white">FastAPI</span>
-                                        <span class="px-2 py-0.5 rounded bg-white/[0.06] border border-white/10 font-mono text-[11px] text-white">Multi-Tenancy</span>
-                                        <span class="px-2 py-0.5 rounded bg-white/[0.06] border border-white/10 font-mono text-[11px] text-white">Split Pix</span>
-                                        <span class="px-2 py-0.5 rounded bg-white/[0.06] border border-white/10 font-mono text-[11px] text-white">Redis SSE</span>
-                                        <span class="px-2 py-0.5 rounded bg-white/[0.06] border border-white/10 font-mono text-[11px] text-white">Coolify CI/CD</span>
-                                    </div>
-                                </div>
-
-                                <div class="flex flex-wrap gap-2 pt-3.5 border-t border-white/[0.07]">
-                                    <span class="inline-flex items-center gap-1.5 rounded-lg bg-brand-950/80 border border-brand-500/30 px-3 py-1.5 text-xs font-semibold text-brand-300">
-                                        <i class="fa-solid fa-building-columns text-brand-400"></i> Core Contábil
-                                    </span>
-                                    <span class="inline-flex items-center gap-1.5 rounded-lg border border-white/10 bg-white/[0.04] px-3 py-1.5 text-xs text-[#c4bbb0]">
-                                        <i class="fa-solid fa-bolt text-brand-400"></i> Alpha Solux
-                                    </span>
-                                </div>
-                            </div>
-                        </article>
-
                         <!-- CARD 6: Licitize & DS-160 -->
-                        <article class="project-card flex-shrink-0 w-full lg:w-[calc(50%-12px)] snap-start glass-card rounded-2xl overflow-hidden flex flex-col group border border-white/10" data-category="enterprise rpa">
+                        <article id="rpas" class="project-card flex-shrink-0 w-full lg:w-[calc(50%-12px)] snap-start glass-card rounded-2xl overflow-hidden flex flex-col group border border-white/10" data-category="enterprise rpa">
                             <div class="relative w-full h-48 sm:h-52 overflow-hidden bg-black">
                                 <img loading="lazy" decoding="async" src="assets/licitize-rpa.jpg" alt="Licitize & DS-160 RPAs" class="w-full h-full object-cover object-center transform group-hover:scale-105 transition-transform duration-500 opacity-90 group-hover:opacity-100">
                                 <div class="absolute inset-0 bg-gradient-to-t from-[#12100e] via-transparent to-black/40"></div>
@@ -591,14 +700,14 @@
                                     </div>
 
                                     <p class="text-[#c4bbb0] text-sm leading-relaxed mb-3">
-                                        Automação de pregões eletrônicos em tempo real e formulários consulares com quebra de CAPTCHA.
+                                        Automação de processos em pregões eletrônicos e formulários consulares.
                                     </p>
 
                                     <ul class="text-[#a89e90] text-xs leading-relaxed space-y-1 mb-4 list-disc list-inside">
-                                        <li><strong>Licitize:</strong> lances e monitoramento de pregões com latência sub-segundo via Playwright</li>
+                                        <li><strong>Licitize:</strong> monitoramento de pregões e execução de fluxos com Playwright</li>
                                         <li><strong>DS-160:</strong> automação de formulário de visto americano com auditoria de dados</li>
-                                        <li>Resolução autônoma de CAPTCHAs e isolamento seguro em Docker</li>
-                                        <li>Alta disponibilidade e tolerância a falhas em servidores VPS</li>
+                                        <li>Execução isolada em containers Docker</li>
+                                        <li>Tratamento de falhas e execução em servidores VPS</li>
                                     </ul>
 
                                     <div class="flex flex-wrap gap-1.5 mb-5">
@@ -621,65 +730,8 @@
                             </div>
                         </article>
 
-                        <!-- CARD 7: Andreza Correios -->
-                        <article class="project-card flex-shrink-0 w-full lg:w-[calc(50%-12px)] snap-start glass-card rounded-2xl overflow-hidden flex flex-col group border border-white/10" data-category="bots">
-                            <div class="relative w-full h-48 sm:h-52 overflow-hidden bg-black">
-                                <img loading="lazy" decoding="async" src="assets/andreza-correios.png" alt="Andreza Correios Telegram Bot" class="w-full h-full object-cover object-top transform group-hover:scale-105 transition-transform duration-500 opacity-90 group-hover:opacity-100">
-                                <div class="absolute inset-0 bg-gradient-to-t from-[#12100e] via-transparent to-black/40"></div>
-                                <div class="absolute top-3.5 left-3.5 flex flex-wrap gap-2">
-                                    <span class="inline-flex items-center gap-1.5 rounded-full bg-black/70 backdrop-blur-md border border-amber-500/40 px-3 py-1 font-mono text-[11px] font-semibold text-amber-300">
-                                        <i class="fa-solid fa-box text-xs"></i> Rastreio Automático
-                                    </span>
-                                    <span class="inline-flex items-center gap-1.5 rounded-full bg-emerald-950/80 backdrop-blur-md border border-emerald-500/40 px-2.5 py-1 font-mono text-[11px] font-medium text-emerald-300">
-                                        ● Bot Ativo
-                                    </span>
-                                </div>
-                            </div>
-
-                            <div class="p-5 sm:p-6 flex-1 flex flex-col justify-between">
-                                <div>
-                                    <div class="flex items-start justify-between gap-3 mb-2">
-                                        <div>
-                                            <p class="font-mono text-xs text-amber-400 font-medium uppercase">Bot de Mensageria &amp; Notificações</p>
-                                            <h3 class="font-display font-bold text-xl sm:text-2xl text-white group-hover:text-amber-300 transition-colors">Andreza Correios</h3>
-                                        </div>
-                                        <div class="w-9 h-9 rounded-lg bg-amber-950/60 border border-amber-500/30 flex items-center justify-center text-amber-400 shrink-0">
-                                            <i class="fa-solid fa-box-open text-sm" aria-hidden="true"></i>
-                                        </div>
-                                    </div>
-
-                                    <p class="text-[#c4bbb0] text-sm leading-relaxed mb-3">
-                                        Bot no Telegram para rastreamento automático de encomendas via API dos Correios com notificações instantâneas.
-                                    </p>
-
-                                    <ul class="text-[#a89e90] text-xs leading-relaxed space-y-1 mb-4 list-disc list-inside">
-                                        <li>Monitoramento proativo a cada movimentação sem consultas manuais repetidas</li>
-                                        <li>Persistência dos dados e pacotes no PostgreSQL para entrega confiável</li>
-                                        <li>Alta escalabilidade com arquitetura assíncrona em Telethon e httpx</li>
-                                    </ul>
-
-                                    <div class="flex flex-wrap gap-1.5 mb-5">
-                                        <span class="px-2 py-0.5 rounded bg-white/[0.06] border border-white/10 font-mono text-[11px] text-white">Telethon</span>
-                                        <span class="px-2 py-0.5 rounded bg-white/[0.06] border border-white/10 font-mono text-[11px] text-white">httpx Async</span>
-                                        <span class="px-2 py-0.5 rounded bg-white/[0.06] border border-white/10 font-mono text-[11px] text-white">PostgreSQL</span>
-                                        <span class="px-2 py-0.5 rounded bg-white/[0.06] border border-white/10 font-mono text-[11px] text-white">Docker</span>
-                                        <span class="px-2 py-0.5 rounded bg-white/[0.06] border border-white/10 font-mono text-[11px] text-white">AsyncIO</span>
-                                    </div>
-                                </div>
-
-                                <div class="flex flex-wrap gap-2 pt-3.5 border-t border-white/[0.07]">
-                                    <a href="https://t.me/Andreza_correios_bot" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-2 rounded-lg bg-amber-600 hover:bg-amber-500 px-3.5 py-1.5 text-xs font-semibold text-white transition-all shadow-md shadow-amber-900/30">
-                                        <i class="fa-brands fa-telegram text-sm"></i> Bot @Andreza_correios_bot
-                                    </a>
-                                    <a href="https://www.linkedin.com/posts/isack-foster_andreza-correios-share-7456446986091716608-0RxP" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-1.5 rounded-lg border border-white/15 bg-white/[0.05] hover:bg-white/[0.1] px-3 py-1.5 text-xs font-medium text-white transition-colors">
-                                        <i class="fa-brands fa-linkedin text-sm text-sky-400"></i> LinkedIn
-                                    </a>
-                                </div>
-                            </div>
-                        </article>
-
                         <!-- CARD 8: LinkedIn Connector & OmniChannel IA -->
-                        <article class="project-card flex-shrink-0 w-full lg:w-[calc(50%-12px)] snap-start glass-card rounded-2xl overflow-hidden flex flex-col group border border-white/10" data-category="rpa bots">
+                        <article id="linkedin-connector" class="project-card flex-shrink-0 w-full lg:w-[calc(50%-12px)] snap-start glass-card rounded-2xl overflow-hidden flex flex-col group border border-white/10" data-category="rpa bots">
                             <div class="relative w-full h-48 sm:h-52 overflow-hidden bg-[#15120e] flex items-center justify-center p-6 border-b border-white/[0.06]">
                                 <div class="w-20 h-20 rounded-2xl bg-blue-950/60 border border-blue-500/40 flex items-center justify-center text-blue-400 shadow-xl shadow-blue-950/50">
                                     <i class="fa-brands fa-linkedin text-4xl" aria-hidden="true"></i>
@@ -704,19 +756,19 @@
                                     </div>
 
                                     <p class="text-[#c4bbb0] text-sm leading-relaxed mb-3">
-                                        Automação de conexões estratégicas no LinkedIn com simulação de comportamento humano e hub unificado de mensageria.
+                                        Projeto experimental de organização de oportunidades e fluxos de mensageria.
                                     </p>
 
                                     <ul class="text-[#a89e90] text-xs leading-relaxed space-y-1 mb-4 list-disc list-inside">
-                                        <li>Coleta seletiva de oportunidades de contratação e decisores de tecnologia</li>
-                                        <li>Rotinas de bypass, controle estrito de rate limit e simulação humana</li>
+                                        <li>Organização de oportunidades de tecnologia</li>
+                                        <li>Controle de frequência e tratamento de falhas</li>
                                         <li>Hub de triagem e despacho de mensagens multicanal em tempo real</li>
                                     </ul>
 
                                     <div class="flex flex-wrap gap-1.5 mb-5">
                                         <span class="px-2 py-0.5 rounded bg-white/[0.06] border border-white/10 font-mono text-[11px] text-white">Python</span>
                                         <span class="px-2 py-0.5 rounded bg-white/[0.06] border border-white/10 font-mono text-[11px] text-white">Playwright</span>
-                                        <span class="px-2 py-0.5 rounded bg-white/[0.06] border border-white/10 font-mono text-[11px] text-white">RPA Humanizado</span>
+                                        <span class="px-2 py-0.5 rounded bg-white/[0.06] border border-white/10 font-mono text-[11px] text-white">Automação de fluxos</span>
                                         <span class="px-2 py-0.5 rounded bg-white/[0.06] border border-white/10 font-mono text-[11px] text-white">Docker</span>
                                     </div>
                                 </div>
@@ -728,7 +780,6 @@
                                 </div>
                             </div>
                         </article>
-
                     </div>
                 </div>
 
@@ -747,9 +798,9 @@
                     <div class="inline-flex items-center gap-2 font-mono text-xs text-brand-400 tracking-wider uppercase mb-2">
                         <span class="w-2 h-0.5 bg-brand-500"></span> 02 — Habilidades &amp; Ferramentas
                     </div>
-                    <h2 class="font-display font-bold text-3xl md:text-4xl text-white tracking-tight mb-4">Engenharia Backend &amp; Infraestrutura</h2>
+                    <h2 class="font-display font-bold text-3xl md:text-4xl text-white tracking-tight mb-4">Engenharia de software</h2>
                     <p class="text-[#a89e90] text-base sm:text-lg leading-relaxed">
-                        Domínio prático de padrões arquiteturais, concorrência assíncrona, bancos relacionais/NoSQL e entrega contínua com qualidade garantida por testes.
+                        Experiência prática no desenvolvimento de APIs, interfaces web, persistência, concorrência assíncrona e entrega contínua com testes de regressão.
                     </p>
                 </div>
 
@@ -763,7 +814,7 @@
                         </div>
                         <h3 class="font-display font-bold text-xl text-white mb-2">Arquitetura de Software &amp; RBAC</h3>
                         <p class="text-[#c4bbb0] text-sm leading-relaxed mb-4">
-                            Microsserviços com <strong>FastAPI</strong> sob Clean Architecture / DDD. Autenticação <strong>AWS Cognito (SRP Auth / JWT)</strong>, matriz <strong>RBAC granular</strong>, isolamento <strong>multi-tenant</strong> e concorrência nativa com <strong>AsyncIO</strong>.
+                            APIs com <strong>FastAPI</strong>, arquitetura hexagonal e Clean Architecture. Autenticação <strong>AWS Cognito (SRP Auth / JWT)</strong>, matriz <strong>RBAC granular</strong>, isolamento <strong>multi-tenant</strong> e concorrência nativa com <strong>AsyncIO</strong>.
                         </p>
                         <div class="flex flex-wrap gap-1.5">
                             <span class="px-2 py-0.5 rounded bg-white/[0.05] text-[11px] font-mono text-[#dcd4c7]">Python 3.13</span>
@@ -806,13 +857,26 @@
                         <div class="flex flex-wrap gap-1.5">
                             <span class="px-2 py-0.5 rounded bg-white/[0.05] text-[11px] font-mono text-[#dcd4c7]">Google Places API</span>
                             <span class="px-2 py-0.5 rounded bg-white/[0.05] text-[11px] font-mono text-[#dcd4c7]">Brave Search API</span>
-                            <span class="px-2 py-0.5 rounded bg-white/[0.05] text-[11px] font-mono text-[#dcd4c7]">WhatsApp Automation</span>
+                            <span class="px-2 py-0.5 rounded bg-white/[0.05] text-[11px] font-mono text-[#dcd4c7]">Integrações de mensageria</span>
                             <span class="px-2 py-0.5 rounded bg-white/[0.05] text-[11px] font-mono text-[#dcd4c7]">Docling PyTorch (Local)</span>
                             <span class="px-2 py-0.5 rounded bg-white/[0.05] text-[11px] font-mono text-[#dcd4c7]">Playwright RPA</span>
                             <span class="px-2 py-0.5 rounded bg-white/[0.05] text-[11px] font-mono text-[#dcd4c7]">Mistral AI</span>
                         </div>
                     </div>
 
+                    <!-- Pillar: Frontend and prototypes -->
+                    <div class="glass-card rounded-2xl p-7 border border-white/10 hover:border-brand-500/40 transition-all">
+                        <div class="w-12 h-12 rounded-xl bg-brand-950/60 border border-brand-500/30 flex items-center justify-center text-brand-400 mb-5"><i class="fa-solid fa-code text-xl" aria-hidden="true"></i></div>
+                        <h3 class="font-display font-bold text-xl text-white mb-2">Frontend &amp; Sistemas Web</h3>
+                        <p class="text-[#c4bbb0] text-sm leading-relaxed mb-4">Interfaces responsivas, integração de APIs, painéis e fluxos de autenticação com React e TypeScript.</p>
+                        <div class="flex flex-wrap gap-1.5"><span class="px-2 py-0.5 rounded bg-white/[0.05] text-[11px] font-mono text-[#dcd4c7]">React</span><span class="px-2 py-0.5 rounded bg-white/[0.05] text-[11px] font-mono text-[#dcd4c7]">TypeScript</span><span class="px-2 py-0.5 rounded bg-white/[0.05] text-[11px] font-mono text-[#dcd4c7]">JavaScript</span><span class="px-2 py-0.5 rounded bg-white/[0.05] text-[11px] font-mono text-[#dcd4c7]">Next.js</span></div>
+                    </div>
+                    <div class="glass-card rounded-2xl p-7 border border-white/10 hover:border-brand-500/40 transition-all">
+                        <div class="w-12 h-12 rounded-xl bg-brand-950/60 border border-brand-500/30 flex items-center justify-center text-brand-400 mb-5"><i class="fa-solid fa-microchip text-xl" aria-hidden="true"></i></div>
+                        <h3 class="font-display font-bold text-xl text-white mb-2">IoT &amp; Prototipagem</h3>
+                        <p class="text-[#c4bbb0] text-sm leading-relaxed mb-4">Desenvolvimento experimental de firmware e telemetria com ESP32-S3, C e serviços em Go.</p>
+                        <div class="flex flex-wrap gap-1.5"><span class="px-2 py-0.5 rounded bg-white/[0.05] text-[11px] font-mono text-[#dcd4c7]">ESP32-S3</span><span class="px-2 py-0.5 rounded bg-white/[0.05] text-[11px] font-mono text-[#dcd4c7]">C</span><span class="px-2 py-0.5 rounded bg-white/[0.05] text-[11px] font-mono text-[#dcd4c7]">Go</span><span class="px-2 py-0.5 rounded bg-white/[0.05] text-[11px] font-mono text-[#dcd4c7]">Wi-Fi</span><span class="px-2 py-0.5 rounded bg-white/[0.05] text-[11px] font-mono text-[#dcd4c7]">OTA</span></div>
+                    </div>
                     <!-- Pillar 4: DevOps & Operação em Produção -->
                     <div class="glass-card rounded-2xl p-7 border border-white/10 hover:border-brand-500/40 transition-all">
                         <div class="w-12 h-12 rounded-xl bg-brand-950/60 border border-brand-500/30 flex items-center justify-center text-brand-400 mb-5">
@@ -844,7 +908,7 @@
                     <div class="inline-flex items-center gap-2 font-mono text-xs text-brand-400 tracking-wider uppercase mb-2">
                         <span class="w-2 h-0.5 bg-brand-500"></span> 03 — Trajetória Profissional
                     </div>
-                    <h2 class="font-display font-bold text-3xl md:text-4xl text-white tracking-tight mb-4">Experiência &amp; Empresas</h2>
+                    <h2 class="font-display font-bold text-3xl md:text-4xl text-white tracking-tight mb-4">Experiência profissional</h2>
                     <p class="text-[#a89e90] text-base leading-relaxed">
                         Experiência com desenvolvimento de software, integrações financeiras e automação de processos.
                     </p>
@@ -860,26 +924,26 @@
                         <div class="glass-card rounded-2xl p-6 sm:p-7 border border-white/10">
                             <div class="flex flex-wrap items-center justify-between gap-2 mb-2">
                                 <div class="flex items-center gap-3">
-                                    <h3 class="font-display font-bold text-xl text-white">FixTeam <span class="text-sm font-normal text-[#a89e90]">(Empresa Própria)</span></h3>
+                                    <h3 class="font-display font-bold text-xl text-white">FixTeam <span class="text-sm font-normal text-[#a89e90]">(Projetos independentes)</span></h3>
                                     <span class="text-xs font-semibold px-2.5 py-0.5 rounded-full bg-brand-600/20 text-brand-300 border border-brand-500/30">Atual</span>
                                 </div>
-                                <span class="font-mono text-xs text-[#9e9486]">Jan 2025 – Presente · Empresa Própria</span>
+                                <span class="font-mono text-xs text-[#9e9486]">Jan 2025 – Presente · Desenvolvimento independente</span>
                             </div>
-                            <p class="font-semibold text-brand-400 text-sm mb-3">CEO &amp; Lead Software Architect</p>
+                            <p class="font-semibold text-brand-400 text-sm mb-3">Desenvolvedor de software independente</p>
                             <p class="text-[#c4bbb0] text-sm leading-relaxed mb-3">
-                                Fundador e CEO da FixTeam. Liderança técnica e executiva da plataforma <strong>FixTeam Gestor (Cockpit B2B)</strong>, atendendo <strong class="text-white">2 clientes corporativos ativos em produção contínua</strong>:
+                                Desenvolvimento independente de sistemas e automações sob a marca FixTeam. O <strong>FixTeam Gestor</strong> reúne CRM, prospecção e integração de pagamentos:
                             </p>
                             <ul class="text-[#9e9486] text-xs sm:text-sm leading-relaxed mb-4 space-y-1 list-disc list-inside">
-                                <li>Prospecção geolocalizada ativa integrada às APIs do Google Maps (Places) &amp; Brave Search</li>
+                                <li>Integrações de busca com Google Maps (Places) e Brave Search</li>
                                 <li>Diagnóstico automatizado de sites e geração de pitch comercial via IA generativa</li>
-                                <li>Esteira multicanal com envio de Cold E-mail e automação direta de WhatsApp</li>
+                                <li>Organização de contatos e fluxos de comunicação multicanal</li>
                                 <li>CRM com quadro Kanban, faturamento PIX dinâmico (QR Code) e webhooks</li>
                             </ul>
                             <div class="flex flex-wrap gap-2">
-                                <span class="px-2 py-0.5 rounded bg-white/[0.05] text-[11px] font-mono text-[#a89e90]">CEO FixTeam</span>
+                                <span class="px-2 py-0.5 rounded bg-white/[0.05] text-[11px] font-mono text-[#a89e90]">Desenvolvimento independente</span>
                                 <span class="px-2 py-0.5 rounded bg-white/[0.05] text-[11px] font-mono text-[#a89e90]">FixTeam Gestor</span>
                                 <span class="px-2 py-0.5 rounded bg-white/[0.05] text-[11px] font-mono text-[#a89e90]">Google Places &amp; Brave API</span>
-                                <span class="px-2 py-0.5 rounded bg-white/[0.05] text-[11px] font-mono text-[#a89e90]">WhatsApp Automation</span>
+                                <span class="px-2 py-0.5 rounded bg-white/[0.05] text-[11px] font-mono text-[#a89e90]">Integrações de mensageria</span>
                                 <span class="px-2 py-0.5 rounded bg-white/[0.05] text-[11px] font-mono text-[#a89e90]">Pitch AI</span>
                                 <span class="px-2 py-0.5 rounded bg-white/[0.05] text-[11px] font-mono text-[#a89e90]">PostgreSQL pgvector</span>
                                 <span class="px-2 py-0.5 rounded bg-white/[0.05] text-[11px] font-mono text-[#a89e90]">AWS Cognito</span>
@@ -894,13 +958,13 @@
                             <div class="flex flex-wrap items-center justify-between gap-2 mb-2">
                                 <div class="flex items-center gap-3">
                                     <h3 class="font-display font-bold text-xl text-white">ClickPto <span class="text-sm font-normal text-[#a89e90]">(Grupo Alpha Solux)</span></h3>
-                                    <span class="text-xs font-semibold px-2.5 py-0.5 rounded-full bg-brand-600/20 text-brand-300 border border-brand-500/30">Atual</span>
+                                    <span class="text-xs font-semibold px-2.5 py-0.5 rounded-full bg-brand-600/20 text-brand-300 border border-brand-500/30">Concluído</span>
                                 </div>
-                                <span class="font-mono text-xs text-[#9e9486]">Set 2025 – Presente · Remoto</span>
+                                <span class="font-mono text-xs text-[#9e9486]"><time datetime="2025-09">Set 2025</time> – <time datetime="2026-12">Dez 2026</time> · Remoto</span>
                             </div>
-                            <p class="font-semibold text-brand-400 text-sm mb-3">Analista de Sistemas / Desenvolvedor Backend</p>
+                            <p class="font-semibold text-brand-400 text-sm mb-3">Analista Programador Júnior / Desenvolvedor Backend</p>
                             <p class="text-[#c4bbb0] text-sm leading-relaxed mb-4">
-                                Atuação no core contábil/financeiro do grupo Alpha Solux. Criação e liderança do backend <strong>Contabilidade v2</strong> (Clean Architecture, multi-tenant schema-per-tenant e conciliação de ledgers), integrações financeiras e WebSockets, implementação de <strong>Split Pix em alto volume</strong> e streaming em tempo real via Redis SSE.
+                                Desenvolvi e evoluí o backend contábil/financeiro do grupo Alpha Solux, da primeira versão à migração para PostgreSQL. Trabalhei na integridade dos dados com chaves estrangeiras, índices e ledger append-only, além de conciliação, integração de pagamentos, Split Pix e prevenção de transações duplicadas.
                             </p>
                             <div class="flex flex-wrap gap-2">
                                 <span class="px-2 py-0.5 rounded bg-white/[0.05] text-[11px] font-mono text-[#a89e90]">FastAPI</span>
@@ -924,7 +988,7 @@
                                 </div>
                                 <span class="font-mono text-xs text-[#9e9486]">Nov 2024 – Presente · Consultoria Técnica</span>
                             </div>
-                            <p class="font-semibold text-brand-400 text-sm mb-3">Consultor Especialista em Engenharia de Software</p>
+                            <p class="font-semibold text-brand-400 text-sm mb-3">Desenvolvedor de software · Consultoria técnica</p>
                             <p class="text-[#c4bbb0] text-sm leading-relaxed mb-4">
                                 Arquitetura e evolução da suite corporativa <strong>G2 Extratos Bancários</strong>: autenticação <strong>AWS Cognito (SRP Auth)</strong>, <strong>RBAC granular</strong> por escopos de dados, <strong>Portal do Cliente</strong> com esteira Kanban, OCR híbrido com <strong>Docling (PyTorch CPU local)</strong> e exportação formatada para o <strong>Questor ERP</strong>.
                             </p>
@@ -966,11 +1030,11 @@
                         <div class="glass-card rounded-2xl p-6 sm:p-7 border border-white/10">
                             <div class="flex flex-wrap items-center justify-between gap-2 mb-2">
                                 <h3 class="font-display font-bold text-xl text-white">Rime Tecnologia <span class="text-sm font-normal text-[#a89e90]">(Software House)</span></h3>
-                                <span class="font-mono text-xs text-[#9e9486]"><time datetime="2021-03">Março de 2021</time> a <time datetime="2025-05">maio de 2025</time> · Remoto</span>
+                                <span class="font-mono text-xs text-[#9e9486]">Experiência anterior · Remoto</span>
                             </div>
                             <p class="font-semibold text-brand-400 text-sm mb-3">Desenvolvedor Python / Full Cycle</p>
                             <p class="text-[#c4bbb0] text-sm leading-relaxed mb-4">
-                                Concepção e entrega da plataforma <strong>Licitize</strong> (robôs de pregão eletrônico e lances com Playwright), scraping de dados em tempo real, quebra automatizada de CAPTCHAs, VPS Oracle/Azure e containers Docker.
+                                Concepção e entrega da plataforma <strong>Licitize</strong> (robôs de pregão eletrônico e lances com Playwright), coleta e processamento de dados, VPS Oracle/Azure e containers Docker.
                             </p>
                             <div class="flex flex-wrap gap-2">
                                 <span class="px-2 py-0.5 rounded bg-white/[0.05] text-[11px] font-mono text-[#a89e90]">Licitize Platform</span>
@@ -990,14 +1054,14 @@
                                 <h3 class="font-display font-bold text-xl text-white">Consultoria Especializada &amp; Soluções Autônomas</h3>
                                 <span class="font-mono text-xs text-[#9e9486]">Jan 2020 – 2024</span>
                             </div>
-                            <p class="font-semibold text-brand-400 text-sm mb-3">Engenheiro de Software &amp; Automações</p>
+                            <p class="font-semibold text-brand-400 text-sm mb-3">Desenvolvedor de Software &amp; Automações</p>
                             <p class="text-[#c4bbb0] text-sm leading-relaxed mb-4">
-                                Desenvolvimento sob medida de alta performance: <strong>VIPHub</strong> (SaaS para grupos VIP no Telegram/Discord/WhatsApp com leilão Top 100), <strong>RPA DS-160</strong> (Legaltech consular EUA com DuckDB), e mais de 30 bots corporativos em produção simultânea com checkout Pix integrado.
+                                Desenvolvimento de soluções sob medida, automações de formulários, bots e integrações de pagamento para diferentes projetos.
                             </p>
                             <div class="flex flex-wrap gap-2">
-                                <span class="px-2 py-0.5 rounded bg-white/[0.05] text-[11px] font-mono text-[#a89e90]">VIPHub SaaS</span>
+                                <span class="px-2 py-0.5 rounded bg-white/[0.05] text-[11px] font-mono text-[#a89e90]">Soluções web</span>
                                 <span class="px-2 py-0.5 rounded bg-white/[0.05] text-[11px] font-mono text-[#a89e90]">DS-160 Legaltech</span>
-                                <span class="px-2 py-0.5 rounded bg-white/[0.05] text-[11px] font-mono text-[#a89e90]">Bots Telegram (+30)</span>
+                                <span class="px-2 py-0.5 rounded bg-white/[0.05] text-[11px] font-mono text-[#a89e90]">Bots Telegram</span>
                                 <span class="px-2 py-0.5 rounded bg-white/[0.05] text-[11px] font-mono text-[#a89e90]">FastAPI Hexagonal</span>
                                 <span class="px-2 py-0.5 rounded bg-white/[0.05] text-[11px] font-mono text-[#a89e90]">Gateway Pix</span>
                             </div>
@@ -1025,7 +1089,7 @@
                                 Tive meu primeiro contato com programação em <strong>2016</strong>. Em <strong>2019</strong>, retomei com exercícios e códigos simples. A partir de <strong>2020</strong>, comecei a desenvolver projetos para clientes, incluindo bots e integrações de pagamento.
                             </p>
                             <p>
-                                Minha trajetória abrange liderança técnica em arquitetura hexagonal, suites contábeis com IA (G2 Extratos com AWS Cognito e RBAC granular), fintechs com multi-tenancy e Split Pix (ClickPto), robôs de alta concorrência (Licitize) e ecossistemas SaaS (VIPHub e Ponto Inteligente). Graduando em <strong>Ciência da Computação</strong>.
+                                Minha trajetória inclui sistemas financeiros, automação contábil com OCR e IA, plataformas SaaS e bots em produção. Na ClickPto, trabalhei com a evolução de um core contábil e integrações de pagamento. Hoje desenvolvo projetos independentes e exploro sistemas ciberfísicos com AquaSafe e Deméter. Curso o 4º período de <strong>Ciência da Computação</strong>.
                             </p>
                         </div>
 
@@ -1036,8 +1100,8 @@
                                 <p class="text-white font-medium">Cariacica, Espírito Santo (ES)</p>
                             </div>
                             <div class="p-4 rounded-xl bg-white/[0.03] border border-white/[0.08]">
-                                <p class="text-xs font-mono text-[#9e9486] uppercase mb-1">Idiomas &amp; Certificações</p>
-                                <p class="text-white font-medium">Português (Nativo) · Inglês A2 (Técnico) · 5 Certs Python</p>
+                                <p class="text-xs font-mono text-[#9e9486] uppercase mb-1">Idiomas</p>
+                                <p class="text-white font-medium">Português (nativo) · Inglês básico (leitura técnica)</p>
                             </div>
                         </div>
                     </div>
@@ -1083,11 +1147,11 @@
                     </span>
 
                     <h2 class="font-display font-bold text-3xl sm:text-4xl text-white tracking-tight mb-4">
-                        Pronto para transformar sua demanda em código de produção?
+                        Vamos construir algo útil?
                     </h2>
 
                     <p class="text-[#c4bbb0] text-base sm:text-lg max-w-2xl mx-auto leading-relaxed mb-8">
-                        Seja para construir APIs resilientes, integrar pagamentos/ledgers, orquestrar robôs de alta performance ou desenhar pipelines de IA local, estou à disposição para novos desafios e posições.
+                        Estou disponível para oportunidades em desenvolvimento backend e full stack, integrações, automação e projetos de software.
                     </p>
 
                     <!-- Contact Actions -->
@@ -1127,132 +1191,112 @@
     <script>
         document.addEventListener('DOMContentLoaded', () => {
             const track = document.getElementById('projects-track');
-            const prevBtn = document.getElementById('carousel-prev');
-            const nextBtn = document.getElementById('carousel-next');
+            const prev = document.getElementById('carousel-prev');
+            const next = document.getElementById('carousel-next');
             const counter = document.getElementById('carousel-counter');
-            const dotsContainer = document.getElementById('carousel-dots');
-            const filterButtons = document.querySelectorAll('.filter-btn');
-            const projectCards = Array.from(document.querySelectorAll('.project-card'));
+            const dots = document.getElementById('carousel-dots');
+            const filters = Array.from(document.querySelectorAll('.filter-btn'));
+            const cards = Array.from(document.querySelectorAll('.project-card'));
+            if (!track || !prev || !next || !counter || !dots) return;
 
-            if (!track) return;
-
-            function getVisibleCards() {
-                return projectCards.filter(c => c.style.display !== 'none');
+            const reducedMotion = window.matchMedia('(prefers-reduced-motion: reduce)');
+            const visibleCards = () => cards.filter(card => !card.hidden);
+            const maxScroll = () => Math.max(0, track.scrollWidth - track.clientWidth);
+            const positionOf = card => Math.min(maxScroll(), Math.max(0,
+                card.getBoundingClientRect().left - track.getBoundingClientRect().left + track.scrollLeft));
+            let points = [], activeIndex = 0;
+            let pending = null;
+            function getPoints() {
+                const result = [];
+                for (const card of visibleCards()) {
+                    const position = positionOf(card);
+                    if (!result.length || Math.abs(result[result.length - 1].position - position) > 2) {
+                        result.push({ position, card });
+                    }
+                }
+                return result;
             }
-
-            function updateCarouselState() {
-                const visibleCards = getVisibleCards();
-                const total = visibleCards.length;
-                if (total === 0) {
-                    if (counter) counter.textContent = '00 / 00';
-                    if (dotsContainer) dotsContainer.innerHTML = '';
-                    if (prevBtn) prevBtn.disabled = true;
-                    if (nextBtn) nextBtn.disabled = true;
-                    return;
-                }
-
-                const trackLeft = track.scrollLeft;
-                const trackWidth = track.clientWidth;
-                const scrollWidth = track.scrollWidth;
-
-                let activeIndex = 0;
-                let minDiff = Infinity;
-                visibleCards.forEach((card, idx) => {
-                    const diff = Math.abs(card.offsetLeft - track.offsetLeft - trackLeft);
-                    if (diff < minDiff) {
-                        minDiff = diff;
-                        activeIndex = idx;
-                    }
+            function update() {
+                let nearest = 0, minDiff = Infinity;
+                points.forEach(({position}, index) => {
+                    const diff = Math.abs(position - track.scrollLeft);
+                    if (diff < minDiff) { nearest = index; minDiff = diff; }
                 });
-
-                if (counter) {
-                    const currentNum = String(activeIndex + 1).padStart(2, '0');
-                    const totalNum = String(total).padStart(2, '0');
-                    counter.textContent = `${currentNum} / ${totalNum}`;
-                }
-
-                if (prevBtn) prevBtn.disabled = trackLeft <= 10;
-                if (nextBtn) nextBtn.disabled = trackLeft + trackWidth >= scrollWidth - 15;
-
-                const dots = dotsContainer.querySelectorAll('.carousel-dot');
-                dots.forEach((dot, idx) => {
-                    if (idx === activeIndex) {
-                        dot.classList.remove('bg-white/20', 'w-2');
-                        dot.classList.add('bg-brand-500', 'w-6');
-                    } else {
-                        dot.classList.remove('bg-brand-500', 'w-6');
-                        dot.classList.add('bg-white/20', 'w-2');
-                    }
+                activeIndex = nearest;
+                const pad = num => String(num).padStart(2, '0');
+                const value = points.length ? pad(activeIndex + 1) + ' / ' + pad(points.length) : '00 / 00';
+                if (counter.textContent !== value) counter.textContent = value;
+                prev.disabled = !points.length || activeIndex === 0 && track.scrollLeft <= 2;
+                next.disabled = !points.length || activeIndex === points.length - 1 && track.scrollLeft >= maxScroll() - 2;
+                Array.from(dots.children).forEach((dot, index) => {
+                    if (index === activeIndex) dot.setAttribute('aria-current', 'true');
+                    else dot.removeAttribute('aria-current');
+                    dot.classList.toggle('bg-brand-500', index === activeIndex);
+                    dot.classList.toggle('bg-white/20', index !== activeIndex);
+                    dot.classList.toggle('w-6', index === activeIndex);
+                    dot.classList.toggle('w-2', index !== activeIndex);
                 });
             }
-
-            function renderDots() {
-                if (!dotsContainer) return;
-                dotsContainer.innerHTML = '';
-                const visibleCards = getVisibleCards();
-                visibleCards.forEach((card, idx) => {
+            function move(index) {
+                const point = points[Math.min(points.length - 1, Math.max(0, index))];
+                if (point) track.scrollTo({left: point.position, behavior: reducedMotion.matches ? 'auto' : 'smooth'});
+            }
+            function rebuild() {
+                points = getPoints();
+                dots.replaceChildren();
+                points.forEach(({card}, index) => {
                     const dot = document.createElement('button');
                     dot.type = 'button';
-                    dot.setAttribute('aria-label', `Ir para projeto ${idx + 1}`);
-                    dot.className = `carousel-dot h-2 rounded-full transition-all duration-300 cursor-pointer ${idx === 0 ? 'bg-brand-500 w-6' : 'bg-white/20 w-2 hover:bg-white/40'}`;
-                    dot.addEventListener('click', () => {
-                        card.scrollIntoView({ behavior: 'smooth', block: 'nearest', inline: 'start' });
-                    });
-                    dotsContainer.appendChild(dot);
+                    const title = card.querySelector('h3')?.textContent.trim() || 'Projeto ' + (index + 1);
+                    dot.setAttribute('aria-label', 'Mostrar ' + title);
+                    dot.className = 'carousel-dot h-3 rounded-full transition-all duration-200 cursor-pointer bg-white/20 w-2';
+                    dot.addEventListener('click', () => move(index));
+                    dots.appendChild(dot);
                 });
+                update();
             }
-
-            if (prevBtn) {
-                prevBtn.addEventListener('click', () => {
-                    const visibleCards = getVisibleCards();
-                    const cardWidth = visibleCards[0]?.offsetWidth || 350;
-                    track.scrollBy({ left: -(cardWidth + 24), behavior: 'smooth' });
+            function setFilter(button, reset = true) {
+                filters.forEach(b => {
+                    const selected = b === button;
+                    b.setAttribute('aria-pressed', String(selected));
+                    b.classList.toggle('active', selected);
+                    const pairs = [['bg-brand-600','bg-white/[0.04]'], ['text-white','text-[#c4bbb0]'], ['border-brand-600','border-white/10']];
+                    pairs.forEach(([on,off]) => { b.classList.toggle(on, selected); b.classList.toggle(off, !selected); });
                 });
-            }
-
-            if (nextBtn) {
-                nextBtn.addEventListener('click', () => {
-                    const visibleCards = getVisibleCards();
-                    const cardWidth = visibleCards[0]?.offsetWidth || 350;
-                    track.scrollBy({ left: (cardWidth + 24), behavior: 'smooth' });
+                const category = button.dataset.filter;
+                cards.forEach(card => {
+                    card.hidden = category !== 'all' && !(card.dataset.category || '').split(/\s+/).includes(category);
+                    // Tailwind flex is an explicit display rule: ensure hidden cards do not occupy layout.
+                    card.style.display = card.hidden ? 'none' : '';
                 });
+                if (reset) {
+                    track.scrollTo({left: 0, behavior: 'instant'});
+                    // Reset before rebuilding geometry.
+                }
+                rebuild();
             }
-
-            let scrollTimer;
+            prev.addEventListener('click', () => move(activeIndex - 1));
+            next.addEventListener('click', () => move(activeIndex + 1));
             track.addEventListener('scroll', () => {
-                clearTimeout(scrollTimer);
-                scrollTimer = setTimeout(updateCarouselState, 50);
-            }, { passive: true });
-
-            filterButtons.forEach(btn => {
-                btn.addEventListener('click', () => {
-                    filterButtons.forEach(b => {
-                        b.classList.remove('active', 'bg-brand-600', 'text-white', 'border-brand-600');
-                        b.classList.add('bg-white/[0.04]', 'text-[#c4bbb0]', 'border-white/10');
-                    });
-
-                    btn.classList.add('active', 'bg-brand-600', 'text-white', 'border-brand-600');
-                    btn.classList.remove('bg-white/[0.04]', 'text-[#c4bbb0]', 'border-white/10');
-
-                    const filter = btn.getAttribute('data-filter');
-
-                    projectCards.forEach(card => {
-                        const category = card.getAttribute('data-category') || '';
-                        if (filter === 'all' || category.split(' ').includes(filter)) {
-                            card.style.display = 'flex';
-                        } else {
-                            card.style.display = 'none';
-                        }
-                    });
-
-                    track.scrollTo({ left: 0, behavior: 'smooth' });
-                    renderDots();
-                    setTimeout(updateCarouselState, 150);
-                });
-            });
-
-            renderDots();
-            updateCarouselState();
+                if (pending !== null) return;
+                pending = requestAnimationFrame(() => { pending = null; update(); });
+            }, {passive: true});
+            filters.forEach(b => b.addEventListener('click', () => setFilter(b)));
+            const all = filters.find(b => b.dataset.filter === 'all');
+            if (all) setFilter(all, false); else rebuild();
+            if ('ResizeObserver' in window) new ResizeObserver(rebuild).observe(track);
+            else window.addEventListener('resize', rebuild);
+            // Direct case links also work from external pages or the GitHub profile.
+            function revealHash() {
+                const card = cards.find(c => '#' + c.id === location.hash);
+                if (!card) return;
+                if (card.hidden && all) setFilter(all);
+                const target = points.findIndex(p => p.card === card);
+                if (target >= 0) move(target);
+                else track.scrollTo({left: positionOf(card), behavior:'instant'});
+            }
+            window.addEventListener('hashchange', revealHash);
+            revealHash();
         });
     </script>
 </body>
